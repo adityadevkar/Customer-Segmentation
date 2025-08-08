@@ -1,0 +1,2173 @@
+Customer_id,Customer_Name,District,Recency,Frequency,Monetary,Customer_Segments
+89472859,"Ekaraj Dash",Pune,569,1,12.32,Hibernating
+18940384,"Anita Sehgal",Nanded,219,1,13.25,Promising
+76441843,"Neelima Chander",Ahmednagar,427,1,16.86,Hibernating
+81462774,"Ishaan Sarkar",Thane,344,1,16.86,Hibernating
+20951294,"Sathvik Dhar",Nagpur,469,1,22.04,Hibernating
+44859592,"Dhriti Koshy",Thane,160,1,22.04,"Potential Loyalists"
+66866026,"Vyanjana Nagi",Ahmednagar,216,1,37.8,Promising
+51387106,"Nandini Devi",Pune,159,1,39.75,"Potential Loyalists"
+59830126,"Raghav Iyengar",Nagpur,70,1,40.7,"Potential Loyalists"
+37288781,"Kritika Narayan",Satara,334,1,43.05,Hibernating
+98241853,"Lila Mangal",Satara,606,1,44.08,Hibernating
+68906393,"Zilmil Ranganathan",Pune,162,1,44.28,"Potential Loyalists"
+80952275,"Kevin Babu",Aurangabad,398,1,46.62,Hibernating
+6186471,"Dominic Koshy",Nanded,318,1,46.62,Hibernating
+18986315,"Adweta Wason",Solapur,187,1,46.62,Promising
+12769552,"Chameli Ranganathan",Satara,180,1,48.55,Promising
+44174426,"Girindra Nair",Pune,572,1,53.49,Hibernating
+40692378,"Chatresh Rastogi",Jalgaon,572,1,58.59,Hibernating
+57548210,"Alka Varughese",Thane,430,1,58.59,Hibernating
+7551173,"Chandran Sur",Nagpur,345,1,58.59,Hibernating
+81373608,"Priya Rai",Nagpur,502,1,66.12,Hibernating
+97277696,"Ijaya Halder",Nagpur,399,1,66.12,Hibernating
+3399251,"Ekalinga Bhatt",Pune,392,1,66.42,Hibernating
+34526442,"Harita Chatterjee",Pune,75,1,68.49,"Potential Loyalists"
+64106072,"Pratyush Majumdar",Aurangabad,580,1,77.11,Hibernating
+62526813,"Keya Bansal",Nagpur,148,1,77.11,"Potential Loyalists"
+87444738,"Meghana Prabhu","Mumbai Suburban",114,1,77.11,"Potential Loyalists"
+25850478,"Jeevika Taneja",Raigad,65,1,79.3,"Potential Loyalists"
+50484778,"Hiral Saxena",Amravati,478,1,80.25,Hibernating
+25795941,"Urishilla Dhillon",Satara,476,1,80.25,Hibernating
+32426778,"Falguni Kapadia",Thane,113,1,81.4,"Potential Loyalists"
+16484167,"Hemal Bala",Nagpur,635,1,84.2,Hibernating
+53100521,"Mitesh Bora",Solapur,227,1,87.3,Promising
+25915909,"Gaurangi Singh","Mumbai Suburban",149,1,88.18,"Potential Loyalists"
+4444673,"Chatresh Patla",Jalgaon,255,1,88.43,Hibernating
+5901440,"Faris Chopra",Amravati,657,1,90.56,Hibernating
+79076101,"Maanav Gaba",Amravati,349,1,96.33,Hibernating
+39423691,"Lucky Goel",Solapur,433,1,97.04,Hibernating
+85838438,"Advay Mann",Pune,409,1,97.04,Hibernating
+67528368,"Anay Rana",Pune,184,1,97.1,Promising
+10745302,"Yochana Shukla",Nanded,409,1,98.32,Hibernating
+3660263,"Jagdish Bains",Thane,283,1,98.32,Hibernating
+77625089,"Omisha Kalla",Sangli,539,1,101.28,Hibernating
+32656885,"Xiti Sane",Sangli,181,1,101.28,Promising
+17843667,"Yauvani Purohit",Ahmednagar,88,1,101.28,"Potential Loyalists"
+66629497,"Widisha Kaur","Mumbai Suburban",284,1,102.44,Hibernating
+78750264,"Krishna Choudhry",Aurangabad,489,1,106.98,Hibernating
+10797688,"Sudiksha Mannan",Amravati,326,1,109.03,Hibernating
+58873572,"Chandran Kale",Jalgaon,574,1,117.18,Hibernating
+30367559,"Bhavna Guha",Amravati,115,1,117.18,"Potential Loyalists"
+22613559,"Omya Johal","Mumbai Suburban",527,1,118.95,Hibernating
+19179897,"Tarak Nagi",Raigad,143,1,122.1,"Potential Loyalists"
+16485871,"Chaman Kota",Pune,389,1,127.16,Hibernating
+25665997,"Barkha Sodhi","Mumbai Suburban",175,1,129.15,"Potential Loyalists"
+64722323,"Harish Kant",Kolhapur,542,1,130.01,Hibernating
+59207798,"Chakrika Bhargava",Raigad,104,2,131.98,"Loyal Customers"
+25294147,"Daksh Guha",Jalgaon,348,1,132.27,Hibernating
+94552818,"Pooja Lalla",Jalgaon,348,1,132.27,Hibernating
+76218218,"Vedant Dubey",Aurangabad,342,2,133.67,Hibernating
+56480776,"Matthew Parsa",Amravati,212,1,136.6,Promising
+55007963,"Darika Borah",Kolhapur,117,1,136.6,"Potential Loyalists"
+16640907,"Anjali Choudhary",Nashik,632,1,139.86,Hibernating
+7522036,"Kashvi Karan",Nagpur,511,1,139.86,Hibernating
+70966268,"Odika Mahal",Pune,438,1,141.28,Hibernating
+29941225,"Oviya Bhandari",Nanded,647,1,145.65,Hibernating
+45700739,"Luke Dar",Satara,271,2,150.9,Hibernating
+82770142,"Balveer Brar",Pune,59,1,154.22,"Potential Loyalists"
+19393135,"Nathaniel Gokhale",Kolhapur,204,1,160.07,Promising
+88130777,"Darsh Gupta",Kolhapur,180,1,162.67,Promising
+40419593,"Siya Pandit",Nagpur,89,1,166.42,"Potential Loyalists"
+48481702,"Dayita Kothari",Thane,137,1,168.4,"Potential Loyalists"
+76020843,"Banjeet Behl",Aurangabad,156,2,170.36,"Loyal Customers"
+644189,"Tanay Sahni",Nagpur,192,1,171.2,Promising
+11071601,"Ojas Ahuja",Kolhapur,169,2,173.44,"Loyal Customers"
+9195970,"Riya Uppal",Jalgaon,657,1,176.86,Hibernating
+7687234,"Farhan Sheth",Nagpur,523,1,176.86,Hibernating
+50015282,"Ekbal Shan",Thane,109,2,177.36,"Loyal Customers"
+27694927,"Vedant Chandra",Pune,413,1,181.12,Hibernating
+88215615,"Falan Dar",Thane,107,1,183.76,"Potential Loyalists"
+60591625,"Fitan Kunda",Nagpur,80,1,186.08,"Potential Loyalists"
+80476444,"Qadim Bail","Mumbai Suburban",354,1,189.47,Hibernating
+26936578,"Lavanya Bawa","Mumbai Suburban",526,1,192.18,Hibernating
+2365348,"Zashil Varghese",Kolhapur,213,1,194.08,Promising
+28173165,"Gayathri Padmanabhan",Kolhapur,623,1,197.39,Hibernating
+49769532,"Yashawini Barman",Satara,388,1,197.39,Hibernating
+64403005,"Ojas Sahota","Mumbai Suburban",160,1,197.39,"Potential Loyalists"
+83597876,"Tanmayi Oak","Mumbai Suburban",191,2,203.13,"Loyal Customers"
+15417130,"Henry Arora",Nagpur,326,1,204.88,Hibernating
+31981068,"Hemang Sarkar",Raigad,133,1,205.47,"Potential Loyalists"
+33472376,"Krisha Misra",Pune,134,2,207.13,"Loyal Customers"
+36885115,"Agastya Contractor",Nashik,533,1,211.25,Hibernating
+31978160,"Kiaan Khare",Nashik,267,1,215.65,Hibernating
+81136091,"Yuvraj Chander",Solapur,265,1,215.65,Hibernating
+97509888,"Rushil Patil",Thane,120,1,215.65,"Potential Loyalists"
+6025470,"Isaac Mander",Nanded,445,1,217.4,Hibernating
+12778027,"Eshana Prabhu",Amravati,385,2,219.75,Hibernating
+89142848,"Vasudha Jain",Pune,581,1,223.27,Hibernating
+73807097,"Manbir Manda",Kolhapur,81,1,223.27,"Potential Loyalists"
+1771249,"Samesh Devi",Aurangabad,298,1,225.21,Hibernating
+50680889,"Warda Karan",Raigad,296,1,225.21,Hibernating
+79919160,"Qasim Rai",Thane,283,2,228.98,Hibernating
+77217240,"Tristan Aurora",Aurangabad,119,1,229.04,"Potential Loyalists"
+85476508,"Orinder Dua",Aurangabad,92,1,229.04,"Potential Loyalists"
+60446619,"Yashvi Kar",Raigad,134,2,230.4,"Loyal Customers"
+43243913,"Rushil Iyer","Mumbai Suburban",455,1,231.33,Hibernating
+39957741,"Siddharth Sibal",Solapur,119,2,236.09,"Loyal Customers"
+96149069,"Omisha Pall",Kolhapur,456,1,236.51,Hibernating
+91320466,"Laban Raju","Mumbai Suburban",204,1,236.51,Promising
+52815265,"Daniel Bains",Nagpur,652,1,237.62,Hibernating
+33280073,"Yuvraj Lad",Aurangabad,502,1,240.75,Hibernating
+94165062,"Siddharth Shroff",Thane,456,1,242.57,Hibernating
+71176678,"Garima Tata",Solapur,607,1,244.05,Hibernating
+37915052,"Ayush Kade",Nashik,495,1,244.05,Hibernating
+13265605,"Yatin Krishnamurthy","Mumbai Suburban",587,1,247.48,Hibernating
+11228463,"Theodore Cherian",Nashik,228,1,247.48,Hibernating
+35237846,"Bakhshi Varkey",Pune,227,1,247.48,Promising
+69088723,"Triveni Nori",Ahmednagar,547,1,254.16,Hibernating
+81046421,"Jacob Narayan",Thane,503,1,254.16,Hibernating
+29361038,"Idika Gade",Satara,293,1,254.32,Hibernating
+35435896,"Abhiram Tiwari",Pune,253,1,254.32,Hibernating
+30788486,"Vrishti Mittal",Amravati,229,2,259.93,Hibernating
+37227953,"Madhav Raghavan",Solapur,61,1,260.02,"Potential Loyalists"
+62868582,"Chaitaly Anand",Raigad,436,1,261.03,Hibernating
+34761418,"Nitesh De",Satara,455,1,261.9,Hibernating
+65121696,"Warinder Gopal",Kolhapur,653,1,264.89,Hibernating
+10608845,"Aadi Gole",Pune,463,1,264.89,Hibernating
+59643062,"Reyansh Khatri",Thane,339,1,265.29,Hibernating
+15391556,"Ria Pau",Ahmednagar,581,1,267.61,Hibernating
+1449273,"Forum Deol",Pune,488,2,269.14,Hibernating
+70965437,"Ayush Lanka",Amravati,342,1,269.38,Hibernating
+95558510,"Ekaraj Halder",Nashik,424,1,271.68,Hibernating
+70243933,"Irya Gola",Kolhapur,393,1,271.68,Hibernating
+83058329,"Fariq Arya",Solapur,115,1,274.25,"Potential Loyalists"
+88745052,"Leena Zacharia",Thane,580,1,275.03,Hibernating
+63376126,"Michael Pall",Pune,545,1,275.03,Hibernating
+17106161,"Gagan Prabhakar",Aurangabad,645,1,281.73,Hibernating
+23448955,"Pranit Gade",Aurangabad,354,1,282.56,Hibernating
+36587003,"Amaira Nagi",Sangli,551,1,288.27,Hibernating
+87256913,"Abhiram Kannan",Pune,103,1,288.27,"Potential Loyalists"
+24896263,"Nachiket Prasad",Nagpur,395,1,288.38,Hibernating
+31410886,"Ayush Manda",Pune,280,1,288.38,Hibernating
+80759416,"Pavani Prabhakar",Thane,59,1,288.38,"Potential Loyalists"
+35690581,"Sachi Jani",Jalgaon,270,2,288.99,Hibernating
+94430842,"Pallavi Kothari",Amravati,357,1,291.12,Hibernating
+39301587,"Kritika Chaudhuri",Pune,215,1,291.12,Promising
+78903046,"Dakshesh Sundaram",Jalgaon,168,2,291.44,"Loyal Customers"
+81174361,"Shivansh Sawhney",Ahmednagar,123,1,294.96,"Potential Loyalists"
+14207332,"Ucchal Uppal",Pune,202,2,295.17,"Potential Loyalists"
+27692428,"Warjas Tara",Amravati,82,2,295.3,"Loyal Customers"
+16230299,"Urvi Koshy","Mumbai Suburban",434,1,296.94,Hibernating
+98625898,"Raagini Taneja",Pune,228,2,304.8,"Potential Loyalists"
+29664214,"Vrishti Chopra",Raigad,483,1,305.1,Hibernating
+76202036,"Ishita Patla","Mumbai Suburban",124,1,305.1,"Potential Loyalists"
+55803572,"Champak Palla",Sangli,354,1,309,Hibernating
+31527100,"Triya Tailor",Satara,571,1,309.62,Hibernating
+72164737,"Mugdha Mohan",Amravati,403,1,309.62,Hibernating
+83610315,"Nachiket Roy","Mumbai Suburban",230,1,310.69,Hibernating
+34713143,"Ganga Sabharwal",Solapur,486,1,316.02,Hibernating
+45383958,"Aachal Mangat",Nashik,312,1,317.8,Hibernating
+8881320,"Tanmayi Sem",Kolhapur,65,2,317.88,"Loyal Customers"
+89784343,"Radhika Kaul",Nagpur,157,2,319.51,"Loyal Customers"
+91768226,"Vansha Walia","Mumbai Suburban",294,1,320.14,Hibernating
+33617546,"Harrison Edwin",Pune,115,1,321.28,"Potential Loyalists"
+47590944,"Ayushman Chawla",Pune,183,3,322.9,"Loyal Customers"
+56764791,"Priya Shukla","Mumbai Suburban",555,1,325.08,Hibernating
+17675915,"Rayaan Wable",Kolhapur,337,1,326.06,Hibernating
+38244021,"Samaksh Oza",Nagpur,282,1,326.06,Hibernating
+966247,"Jeevika Deo",Raigad,258,1,326.42,Hibernating
+52279849,"Henry Sawhney",Amravati,540,1,327.09,Hibernating
+59619739,"Charan Ramanathan",Kolhapur,439,1,327.09,Hibernating
+70391758,"Meghana Palan",Pune,595,1,327.1,Hibernating
+67271824,"Liam Rama",Sangli,114,1,328.51,"Potential Loyalists"
+10694081,"Faris Raval",Thane,84,1,332.84,"Potential Loyalists"
+21432404,"Darika Sharaf",Raigad,475,1,339.76,Hibernating
+83588803,"Indira Sabharwal",Pune,357,1,339.76,Hibernating
+12415659,"Damini Wagle",Satara,173,1,340.36,"Potential Loyalists"
+67896836,"Om Murty",Jalgaon,172,1,340.36,"Potential Loyalists"
+90299101,"Kamala Kakar",Ahmednagar,59,1,340.66,"Potential Loyalists"
+51812283,"Vasana Rajagopalan",Pune,410,1,342.94,Hibernating
+1497747,"Nachiket Kalla","Mumbai Suburban",579,1,343.56,Hibernating
+39645619,"Indira Jaggi",Nanded,209,1,343.56,Promising
+41612464,"Chatura Sodhi",Solapur,129,1,343.56,"Potential Loyalists"
+48943848,"Tarak Nair",Amravati,367,2,353.78,Hibernating
+17696094,"Tanvi Barad","Mumbai Suburban",589,1,354.52,Hibernating
+78439088,"Ria Taneja",Aurangabad,392,1,358.16,Hibernating
+62742797,"Tanvi Dhar",Solapur,292,1,358.16,Hibernating
+10796846,"Waida Sanghvi",Ahmednagar,618,1,359.98,Hibernating
+46682777,"Simon Parekh",Thane,543,1,359.98,Hibernating
+76019750,"Omisha Balan",Aurangabad,261,1,359.98,Hibernating
+3875480,"Harshil Mital",Nagpur,570,1,369.28,Hibernating
+10210309,"Deepa Dewan",Pune,174,1,369.28,"Potential Loyalists"
+82322028,"Reyansh Sinha",Nanded,252,1,371.22,Hibernating
+1529180,"Darsh Gokhale",Sangli,565,2,373.89,Hibernating
+63184222,"Veer Cheema",Thane,535,1,374.68,Hibernating
+39150258,"Dalaja Choudhury",Pune,69,1,374.68,"Potential Loyalists"
+34074184,"Nakul Din","Mumbai Suburban",381,1,378.94,Hibernating
+30265929,"Nandini Brahmbhatt",Sangli,235,1,381.24,Hibernating
+11928321,"Nikita Palan",Raigad,360,2,382.15,Hibernating
+75038062,"Udarsh Bail",Thane,116,2,384.77,"Loyal Customers"
+77921718,"Raghav Bassi",Nashik,496,2,386.47,Hibernating
+16780752,"Avi Soman",Jalgaon,476,1,386.92,Hibernating
+70170606,"Edhitha Chhabra",Pune,394,1,386.92,Hibernating
+64906311,"Balendra Pandey","Mumbai Suburban",183,1,386.92,Promising
+26412689,"Yadavi Rastogi",Solapur,106,1,386.92,"Potential Loyalists"
+3410758,"Qabil Salvi",Jalgaon,646,1,390.03,Hibernating
+22931642,"Lajita Ghosh",Raigad,512,1,390.03,Hibernating
+65772743,"William Kuruvilla",Raigad,301,1,390.03,Hibernating
+63060947,"Kamala Bobal",Thane,412,1,394.78,Hibernating
+26364643,"Zehaan Keer",Pune,94,1,394.78,"Potential Loyalists"
+61024977,"Krishna Manda",Nashik,343,1,395.82,Hibernating
+67701771,"Gaurav Sodhi",Ahmednagar,244,1,395.82,Hibernating
+94706375,"Urishilla Kala",Pune,171,1,395.82,"Potential Loyalists"
+35144658,"Tristan Gulati",Sangli,540,1,397.55,Hibernating
+76512976,"Yashica Pathak",Nashik,276,2,401.25,Hibernating
+11540364,"Jonathan Virk",Jalgaon,411,1,404.07,Hibernating
+26227445,"Krishna Warrior",Raigad,251,1,404.07,Hibernating
+4192351,"Leela Date",Jalgaon,248,1,409.8,Hibernating
+32203588,"Krish Srinivas",Nagpur,69,2,414.47,"Loyal Customers"
+5700842,"Waida Trivedi",Thane,618,1,415.75,Hibernating
+93867669,"Vrishti Bhatti",Aurangabad,462,1,415.75,Hibernating
+63217390,"Warinder Sha","Mumbai Suburban",111,1,415.75,"Potential Loyalists"
+87222820,"Aadhya Padmanabhan",Ahmednagar,371,1,416.65,Hibernating
+77161976,"Kavya Gupta",Pune,214,1,418.48,Promising
+73735548,"Ishanvi Bala",Raigad,210,1,418.48,Promising
+89223620,"Udyati Malhotra",Nagpur,66,1,418.48,"Potential Loyalists"
+89867195,"Akshay Comar",Kolhapur,341,1,419.18,Hibernating
+78053306,"Meera Naik",Raigad,656,1,422.23,Hibernating
+11775073,"Keya Ganesan",Solapur,153,1,422.23,"Potential Loyalists"
+36462363,"Samaksh Mandal",Pune,362,1,422.5,Hibernating
+22020776,"Manan Banerjee",Nagpur,97,1,422.5,"Potential Loyalists"
+94486311,"Ladli Mani","Mumbai Suburban",141,2,424.2,"Loyal Customers"
+92604392,"Kevin Palan",Aurangabad,554,1,424.28,Hibernating
+59517074,"Aarav Murty",Sangli,271,1,424.28,Hibernating
+77128325,"Yug Mangat",Aurangabad,300,2,424.28,Hibernating
+6459100,"Shivansh Mand",Amravati,137,3,424.85,"Loyal Customers"
+37054866,"Avi Sodhi",Jalgaon,211,1,426.72,Promising
+22974816,"Ekantika Muni",Solapur,467,1,432,Hibernating
+40256341,"Sachi Keer",Satara,335,1,432.39,Hibernating
+20360447,"Timothy Dubey",Pune,516,1,439.24,Hibernating
+23976957,"Ryan Sawhney",Solapur,242,1,440.19,Hibernating
+6081270,"Caleb Sane",Pune,491,1,446.54,Hibernating
+89361574,"Nakul Goyal","Mumbai Suburban",299,2,447.47,Hibernating
+11562458,"Parth Raghavan",Nashik,388,2,448.92,Hibernating
+82700270,"Hemal Bhavsar",Sangli,292,1,450.42,Hibernating
+48033969,"Kavya Kunda",Amravati,175,2,454.49,"Loyal Customers"
+47387512,"Shivansh Gaba",Pune,458,1,461.16,Hibernating
+93937586,"Pranav Solanki",Nashik,138,1,461.16,"Potential Loyalists"
+88965399,"Darsh Sura",Nanded,618,1,463.5,Hibernating
+34526570,"Falak Edwin",Nashik,451,2,469.47,Hibernating
+2903620,"Bahadurjit Rama",Ahmednagar,281,2,473.09,Hibernating
+80371626,"Yashasvi Divan",Sangli,563,2,473.18,Hibernating
+58415368,"Frederick Virk",Nagpur,605,1,475.04,Hibernating
+42872865,"Vasatika Chatterjee",Satara,66,1,475.04,"Potential Loyalists"
+11389698,"Chameli Grover",Nashik,533,3,477.52,"At Risk"
+35455991,"Aryan Balakrishnan",Satara,459,2,478.99,Hibernating
+20314691,"Raksha Bhattacharyya",Nanded,139,1,483.05,"Potential Loyalists"
+74195536,"Champak Chhabra",Thane,373,1,485.14,Hibernating
+53782978,"Laban Baria",Thane,593,1,488.01,Hibernating
+59323931,"Ridhi Yadav",Pune,383,1,488.01,Hibernating
+88252625,"Kritika Jha",Nashik,76,2,488.99,"Loyal Customers"
+16376189,"Samaksh Srivastava",Pune,575,1,489.09,Hibernating
+29431960,"Jagdish Manda",Amravati,503,1,489.09,Hibernating
+63025744,"Eta Mander",Ahmednagar,628,1,490.65,Hibernating
+30029998,"Ishwar Edwin",Raigad,473,1,490.65,Hibernating
+70168151,"Akshay Dubey",Solapur,217,2,494.16,"Potential Loyalists"
+1301661,"Yashvi Parekh","Mumbai Suburban",182,1,494.17,Promising
+85020453,"Hamsini Tripathi","Mumbai Suburban",345,2,496.59,Hibernating
+12695670,"Anya Borde",Thane,547,2,498.17,Hibernating
+28413467,"Leena Mane",Kolhapur,218,1,499.26,Promising
+76857266,"Liam Nadig",Nashik,390,2,505.35,Hibernating
+767523,"Maya Khosla",Pune,180,1,505.95,Promising
+53640286,"Quincy Cheema",Nagpur,93,2,506.02,"Loyal Customers"
+55971849,"Orinder Joshi",Solapur,378,2,506.31,Hibernating
+8632679,"Ayaan Bal",Nanded,455,1,508,Hibernating
+27955158,"Abeer Kamdar",Nanded,619,1,509.64,Hibernating
+97419742,"Wishi Doshi",Raigad,380,2,509.76,Hibernating
+12141418,"Faras Patla",Satara,408,1,510.7,Hibernating
+13651980,"Abhiram Basak",Pune,253,2,511.96,Hibernating
+78847070,"Gauri Ramakrishnan",Nagpur,418,1,513.6,Hibernating
+62419778,"Frederick Subramaniam","Mumbai Suburban",362,1,513.6,Hibernating
+68486301,"Bachittar Misra",Ahmednagar,311,2,514.77,Hibernating
+74840437,"Rachit Arya","Mumbai Suburban",512,1,517.03,Hibernating
+45481936,"Robert Gour",Nanded,139,2,522.93,"Loyal Customers"
+80499378,"Ekta Chowdhury",Pune,309,1,527.4,Hibernating
+69034027,"Udarsh Gole","Mumbai Suburban",218,1,530.85,Promising
+73586244,"Netra Oak",Jalgaon,519,1,535.22,Hibernating
+97174235,"Ekapad Atwal",Nagpur,206,1,535.22,Promising
+11503405,"Damyanti Dua",Amravati,537,1,537.24,Hibernating
+18326028,"Lekha Bakshi",Sangli,189,1,537.24,Promising
+64298209,"Girindra Sangha",Satara,173,1,537.24,"Potential Loyalists"
+95382317,"Aradhana Sen",Thane,119,1,537.24,"Potential Loyalists"
+66499992,"Anirudh Barad",Ahmednagar,272,2,537.64,Hibernating
+60565603,"Ladli Tara",Pune,192,2,537.64,"Loyal Customers"
+49449238,"Omaja Mukhopadhyay",Nagpur,200,2,541.49,"Loyal Customers"
+78209683,"Edhitha Barad",Aurangabad,610,1,545,Hibernating
+77220027,"Aryan Krish",Thane,413,1,545.49,Hibernating
+97739583,"Vasudha Nair",Pune,273,1,545.49,Hibernating
+3872421,"Ladli Saran",Nagpur,203,1,550.06,Promising
+30468930,"Nirja Manda",Thane,528,1,551.28,Hibernating
+8817168,"Lajita Sharma",Pune,514,1,551.28,Hibernating
+70221073,"David Setty",Jalgaon,513,1,551.88,Hibernating
+11470681,"Yashawini Sunder",Satara,298,1,551.88,Hibernating
+86294036,"Chatresh Rajagopalan","Mumbai Suburban",607,1,552.2,Hibernating
+31233120,"Veer Krish",Sangli,118,2,552.79,"Loyal Customers"
+47939657,"Idika Sem",Nashik,86,2,553.72,"Loyal Customers"
+13567338,"Wahab Borah",Nanded,457,1,558.24,Hibernating
+62828341,"Darika Deol","Mumbai Suburban",109,1,558.24,"Potential Loyalists"
+8886587,"Aishani Sura",Solapur,181,1,560.7,Promising
+15345667,"Lila Chanda",Pune,326,1,563.45,Hibernating
+78014505,"Kashish Chakraborty",Pune,494,1,563.46,Hibernating
+71755645,"Hemang Raja",Kolhapur,425,1,568.41,Hibernating
+73933840,"Amara Gill","Mumbai Suburban",524,1,568.94,Hibernating
+70420271,"Ryan Ratta",Amravati,478,1,568.94,Hibernating
+14839726,"Lohit Lanka",Ahmednagar,337,2,578.02,Hibernating
+99824171,"Vasatika Ram",Satara,202,2,587.27,"Potential Loyalists"
+75467328,"Warhi Ravel","Mumbai Suburban",376,1,592.17,Hibernating
+30891209,"Azaan Bora",Nanded,269,1,594.45,Hibernating
+90144978,"Pooja Lad",Thane,230,1,594.45,Hibernating
+88684966,"Jalsa Khanna",Thane,643,1,595.36,Hibernating
+94179692,"Faras Bahri",Jalgaon,108,1,595.36,"Potential Loyalists"
+58631874,"Yauvani Bhat",Thane,244,1,597.91,Hibernating
+21866852,"Ojas Morar",Nanded,266,2,598.51,Hibernating
+61406908,"Harrison Mistry",Pune,347,1,598.83,Hibernating
+38327793,"Yug Brar",Solapur,224,2,601.68,"Potential Loyalists"
+54680459,"Fariq Kala",Thane,428,1,607.67,Hibernating
+66233704,"Adya Wason",Thane,285,1,608,Hibernating
+14161586,"Aachal Nazareth",Jalgaon,109,2,613.31,"Loyal Customers"
+79695653,"Yash Hans",Pune,213,2,614.81,"Potential Loyalists"
+53332493,"Anirudh Bose",Nanded,116,3,616.67,"Loyal Customers"
+14693393,"Chavvi Iyer",Raigad,142,2,620.92,"Loyal Customers"
+13963450,"Hemang Kakar",Nagpur,383,1,621.38,Hibernating
+20343501,"Anthony Krishnamurthy",Nashik,229,1,622.81,Hibernating
+35049420,"Udarsh Mangal",Pune,177,1,622.81,"Potential Loyalists"
+89412038,"Ekansh Nagi","Mumbai Suburban",615,1,628.77,Hibernating
+91312072,"Joshua Rana",Raigad,213,2,630.78,"Potential Loyalists"
+14940427,"Sara Rajagopalan",Pune,114,3,630.79,"Loyal Customers"
+61182897,"Yug Dutt",Thane,102,1,630.84,"Potential Loyalists"
+81352781,"Brinda Bassi",Solapur,565,1,633.75,Hibernating
+17939362,"Anjali Yogi",Solapur,469,1,633.75,Hibernating
+9641623,"Samarth Chander",Nashik,210,1,635.6,Promising
+52915166,"Harita Gulati",Pune,363,1,635.64,Hibernating
+10686446,"Onkar Ratti",Pune,280,1,636.42,Hibernating
+69762479,"Joshua Banerjee",Nashik,443,1,638.68,Hibernating
+63092485,"Jeet Magar","Mumbai Suburban",621,1,639.6,Hibernating
+85747175,"Karan Chatterjee",Thane,68,1,639.6,"Potential Loyalists"
+28991365,"Avi Menon","Mumbai Suburban",77,2,641.86,"Loyal Customers"
+52678787,"Zashil Salvi",Satara,72,1,642.56,"Potential Loyalists"
+74761384,"Banjeet Gara",Satara,267,2,649.6,Hibernating
+47990044,"Leela Dubey",Thane,237,1,651.93,Hibernating
+17201639,"Vidhi Toor",Kolhapur,464,1,652.5,Hibernating
+90666073,"Pratyush Dhar","Mumbai Suburban",143,1,652.5,"Potential Loyalists"
+63630649,"Indira Golla",Amravati,304,2,657.3,Hibernating
+2136830,"Bhavya Goswami",Aurangabad,480,1,657.8,Hibernating
+45546750,"Mugdha Pandey",Pune,326,1,657.8,Hibernating
+78412820,"Charvi Bajaj",Amravati,66,2,658.57,"Loyal Customers"
+49258916,"Zehaan Thakur",Pune,629,1,659.58,Hibernating
+50650215,"Isaac Samra",Sangli,489,1,659.58,Hibernating
+18199057,"Xalak Sahni",Jalgaon,69,2,660.24,"Loyal Customers"
+75892474,"Baghyawati Ray",Jalgaon,469,2,665.42,Hibernating
+91384030,"Gaurika Sheth",Kolhapur,322,1,665.68,Hibernating
+51833636,"Ikbal Munshi",Jalgaon,364,2,668.79,Hibernating
+4543215,"Farhan Soni",Sangli,390,1,671.55,Hibernating
+20835909,"Inaya Ramanathan",Sangli,425,1,671.68,Hibernating
+97484394,"Ayush Choudhry","Mumbai Suburban",166,1,671.68,"Potential Loyalists"
+34425723,"Vasatika Saini",Kolhapur,158,1,671.68,"Potential Loyalists"
+52337289,"Pooja Mital","Mumbai Suburban",652,1,672.73,Hibernating
+9650263,"Samar Vasa","Mumbai Suburban",178,2,675.35,"Loyal Customers"
+4594944,"Hardik Mane",Pune,512,1,675.46,Hibernating
+2517955,"Charan Sharma",Aurangabad,309,1,675.63,Hibernating
+35133191,"Ojasvi Sha",Raigad,292,1,675.63,Hibernating
+71229024,"Manbir Ramesh",Ahmednagar,212,2,675.8,"Potential Loyalists"
+49457685,"Bahadurjit Pau","Mumbai Suburban",292,1,680.72,Hibernating
+89418072,"Azad Wason",Pune,258,1,680.72,Hibernating
+56457995,"Turvi Venkataraman",Thane,107,2,680.75,"Loyal Customers"
+90743791,"Vidhi Saxena","Mumbai Suburban",364,1,681.66,Hibernating
+23126356,"Oliver Kaur",Jalgaon,232,3,683.22,"At Risk"
+83039559,"Hemang Jain",Nagpur,309,2,687.08,Hibernating
+95736310,"Bishakha Vora",Kolhapur,646,1,688.14,Hibernating
+6184558,"Gaurang Grewal",Nagpur,630,1,688.14,Hibernating
+18229949,"William Bora",Sangli,171,1,688.14,"Potential Loyalists"
+49260858,"Charan Chaudhary","Mumbai Suburban",609,1,690.08,Hibernating
+15733078,"Ekanta Shukla",Kolhapur,103,1,691.74,"Potential Loyalists"
+19523856,"Aryan Sood",Satara,140,1,695.82,"Potential Loyalists"
+26250082,"Om Bora",Aurangabad,240,1,697.53,Hibernating
+72675976,"Kavya Pingle",Solapur,127,1,697.53,"Potential Loyalists"
+38780509,"Ira Guha",Satara,81,1,697.53,"Potential Loyalists"
+58085779,"Abeer Oak",Sangli,478,1,702.54,Hibernating
+63292875,"Guneet Borah",Pune,475,1,702.71,Hibernating
+65559853,"Yahvi Bali",Thane,88,2,703.98,"Loyal Customers"
+1469696,"Gaurangi Banerjee",Ahmednagar,284,2,704.13,Hibernating
+899941,"Lopa Venkataraman",Pune,397,2,708.98,Hibernating
+38568692,"Guneet Ahluwalia",Thane,415,1,709.04,Hibernating
+40986000,"Charles Gara",Raigad,421,1,709.08,Hibernating
+63451391,"Amrita Kibe","Mumbai Suburban",648,1,709.82,Hibernating
+59095971,"Jason Wagle",Satara,130,1,709.82,"Potential Loyalists"
+97286925,"Omkaar Bedi",Amravati,281,2,710.35,Hibernating
+8138417,"Champak Narayan",Amravati,536,1,710.85,Hibernating
+2667357,"Nathan Kaul",Thane,422,1,710.85,Hibernating
+78961097,"Irya Agarwal",Amravati,269,1,712.86,Hibernating
+90696847,"Balendra Choudhary",Sangli,192,1,712.86,Promising
+28277304,"Chaitanya Mann",Nagpur,132,1,712.86,"Potential Loyalists"
+46675763,"Tanmayi Ramaswamy",Thane,402,2,713.69,Hibernating
+88167544,"Fariq Chawla",Sangli,600,1,714.84,Hibernating
+64017365,"Vasatika Banerjee",Satara,642,1,715.72,Hibernating
+9423628,"Chanakya Dutta",Ahmednagar,639,1,715.72,Hibernating
+98930670,"Anjali Raju",Satara,429,1,715.72,Hibernating
+19705695,"Ayush Kala",Solapur,93,1,715.72,"Potential Loyalists"
+28111842,"Charles Kannan",Ahmednagar,202,2,715.99,"Potential Loyalists"
+97141762,"Banjeet Goda",Ahmednagar,78,2,716.46,"Loyal Customers"
+87943214,"Samar Basak",Nanded,232,1,720.95,Hibernating
+59930550,"Anamika Wali",Nanded,207,1,722.42,Promising
+2134827,"Vasudha Kalita",Sangli,364,1,724.84,Hibernating
+95594611,"Dayita Dass",Nashik,279,1,724.84,Hibernating
+40626729,"Rachit Toor",Jalgaon,78,1,726.41,"Potential Loyalists"
+96009692,"Panini Naik",Amravati,167,2,726.62,"Loyal Customers"
+92098757,"Bhavna Mammen",Satara,191,1,727.95,Promising
+26716400,"Yamini Dey",Nagpur,121,2,728.3,"Loyal Customers"
+16341776,"Oviya Gera",Jalgaon,592,1,728.73,Hibernating
+6622751,"Nachiket Ratti",Pune,557,1,728.73,Hibernating
+13424885,"Azaan Modi",Pune,506,1,728.73,Hibernating
+80850753,"Gautami Rai",Raigad,508,2,736.26,Hibernating
+9105829,"David Gopal",Jalgaon,404,2,737.32,Hibernating
+94854830,"Aarna Dave","Mumbai Suburban",538,1,738.74,Hibernating
+25659794,"Rajeshri Radhakrishnan",Raigad,374,1,738.74,Hibernating
+31328762,"Vanya Sanghvi",Pune,377,2,740.1,Hibernating
+76830090,"Harshil Dey",Sangli,501,1,746.03,Hibernating
+91853589,"Xavier Wali",Pune,479,1,755.66,Hibernating
+48150243,"Ekaja Dube",Raigad,215,2,755.88,"Potential Loyalists"
+28458746,"Dalaja Borde",Amravati,375,2,757.3,Hibernating
+49371494,"Zansi Banik",Nagpur,377,2,758.24,Hibernating
+8395610,"Ranveer Subramanian",Pune,260,2,760.35,Hibernating
+29653387,"Aradhana Rout",Amravati,80,3,763.03,"Loyal Customers"
+96001315,"Jhalak Naidu",Thane,115,2,764.14,"Loyal Customers"
+19556566,"Yashica Doctor",Amravati,215,2,765.66,"Potential Loyalists"
+68307253,"Rachita Borra",Aurangabad,463,1,765.76,Hibernating
+92843141,"Mekhala Seshadri",Jalgaon,150,1,765.76,"Potential Loyalists"
+2875442,"Arunima Vyas",Satara,326,1,766.05,Hibernating
+70230254,"Hamsini Sandhu",Kolhapur,157,2,767.85,"Loyal Customers"
+89995124,"Gauri Butala","Mumbai Suburban",239,2,777.4,Hibernating
+85854265,"Vasatika Naidu",Pune,335,2,779.92,Hibernating
+64162093,"Nakul Mall",Pune,176,3,780.25,"Loyal Customers"
+13462905,"Bimala Rau",Amravati,170,1,781.08,"Potential Loyalists"
+59216664,"Netra Keer",Solapur,97,2,781.13,"Loyal Customers"
+97388817,"Yahvi Bala","Mumbai Suburban",262,1,783.09,Hibernating
+5607734,"Riya Batta",Thane,444,1,784.44,Hibernating
+50527764,"Sai Garg",Ahmednagar,599,1,785.67,Hibernating
+97507853,"Udyati Rana",Pune,92,2,786.91,"Loyal Customers"
+49617531,"Vamakshi Pradhan",Pune,541,2,787.55,Hibernating
+78841932,"Bhavani Rai",Aurangabad,467,2,789.6,Hibernating
+30192942,"Darika Raj",Sangli,145,3,790.59,"Loyal Customers"
+13461704,"Zayan Ratta",Pune,410,1,791.1,Hibernating
+22524981,"Samar Sengupta",Nagpur,378,1,791.1,Hibernating
+86483673,"Ranveer Ranganathan",Sangli,233,1,791.1,Hibernating
+79628054,"Oscar Narula",Sangli,80,3,794.67,"Loyal Customers"
+85016568,"Rudra Mall","Mumbai Suburban",505,1,795.1,Hibernating
+39999278,"Chandresh Khare",Nagpur,431,1,795.1,Hibernating
+408590,"Januja Zachariah",Amravati,379,1,795.1,Hibernating
+65543312,"Logan Pillay",Aurangabad,513,1,795.36,Hibernating
+13122744,"Yashvi Dalal",Ahmednagar,444,1,799.46,Hibernating
+29600229,"Tamanna Borde",Raigad,347,1,799.46,Hibernating
+56248757,"Ekansh Narayan",Pune,125,1,801.81,"Potential Loyalists"
+13130974,"Divya Garde",Amravati,346,1,801.84,Hibernating
+27824078,"Caleb Ramakrishnan",Thane,188,1,801.84,Promising
+79742293,"Faris Mohanty",Thane,261,2,802.63,Hibernating
+65782437,"Geetika Kara",Aurangabad,257,1,802.83,Hibernating
+39674723,"Advika Keer",Pune,232,3,803.56,"At Risk"
+51048402,"Leela Bhandari",Thane,291,2,804.98,Hibernating
+23286884,"Vedika Kaur",Pune,299,2,805.44,Hibernating
+74231111,"Jhalak Varty",Solapur,182,2,810.73,"Loyal Customers"
+58929595,"Aarush Ratti",Pune,150,2,816.23,"Loyal Customers"
+86050297,"Vincent Sahni",Thane,297,1,816.38,Hibernating
+1719710,"Pushti Sabharwal","Mumbai Suburban",471,2,819.81,Hibernating
+22846435,"Jackson Shenoy",Solapur,103,1,820.9,"Potential Loyalists"
+37362180,"Praneel Mangat",Solapur,277,2,821.17,Hibernating
+93318833,"Jagat Sridhar",Satara,62,2,826.68,"Loyal Customers"
+82160592,"Krisha Keer",Raigad,303,1,827.77,Hibernating
+28603182,"Karan Narayan","Mumbai Suburban",190,2,830.71,"Loyal Customers"
+19400174,"Urvi Grover",Sangli,549,1,831.1,Hibernating
+44198187,"Charvi Lanka",Solapur,501,1,831.1,Hibernating
+31384626,"Tanay Desai",Pune,519,1,831.43,Hibernating
+87457446,"Yashodhara Sarraf",Nagpur,145,1,831.43,"Potential Loyalists"
+79789048,"Saumya Bassi",Amravati,419,1,832.06,Hibernating
+82898985,"Reva Pradhan",Thane,370,1,832.06,Hibernating
+99156138,"Yatin Hayer",Jalgaon,502,1,833.28,Hibernating
+75752515,"Gagan Chakraborty",Thane,373,2,834.48,Hibernating
+46088132,"Benjamin Ramanathan",Solapur,310,1,834.78,Hibernating
+81500385,"Upma Gokhale",Aurangabad,390,2,836.28,Hibernating
+24000329,"Aarush Dey",Kolhapur,405,1,836.96,Hibernating
+26805477,"Xavier Hans",Raigad,242,1,836.96,Hibernating
+35302195,"Garima Chahal",Satara,113,2,839.02,"Loyal Customers"
+11705793,"Tripti Barad",Pune,261,2,842.51,Hibernating
+82708090,"Krishna Seshadri",Nanded,500,1,844.28,Hibernating
+81160474,"Adweta Gokhale",Nanded,316,1,844.46,Hibernating
+47295676,"Neel Sandhu",Nanded,391,2,846.08,Hibernating
+60300263,"Sathvik Jani",Nanded,432,2,849.51,Hibernating
+20689141,"Maya Yohannan",Satara,507,2,851.5,Hibernating
+52417972,"Nisha Chadha",Jalgaon,194,3,852.51,"Loyal Customers"
+31000129,"Lohit Kaur",Nanded,162,2,856.87,"Loyal Customers"
+46378942,"Oscar Kurian",Pune,465,1,856.89,Hibernating
+43066953,"Hredhaan Sengupta",Kolhapur,406,1,856.89,Hibernating
+32540616,"Jairaj Sehgal",Pune,360,1,856.89,Hibernating
+51544662,"Hiral Tara",Nanded,315,2,857.76,Hibernating
+54375571,"Omaja Bumb",Kolhapur,480,1,863.18,Hibernating
+54038173,"William Palan",Nashik,315,1,863.18,Hibernating
+93735495,"Urvi Prasad",Satara,200,1,863.18,Promising
+77661491,"Jyoti Srinivas",Aurangabad,531,1,863.43,Hibernating
+23755474,"Jhalak Rajagopal",Thane,611,1,864,Hibernating
+21456226,"Indrajit Mitra",Satara,617,1,864.3,Hibernating
+17521263,"Tanvi Patla",Kolhapur,380,1,864.3,Hibernating
+79942821,"Tristan Pillay",Pune,117,1,864.3,"Potential Loyalists"
+89950235,"Aarav Dayal",Ahmednagar,149,1,869.22,"Potential Loyalists"
+31846190,"Charan Choudhary",Nagpur,185,2,869.82,"Loyal Customers"
+94453274,"Widisha Wali",Sangli,403,2,870.78,Hibernating
+54057428,"Chatura Contractor",Solapur,120,1,874.78,"Potential Loyalists"
+32585389,"Abhimanyu Sachdeva",Nagpur,171,2,874.78,"Loyal Customers"
+39140039,"Upasna Naidu",Thane,139,2,875.74,"Loyal Customers"
+15897933,"Mohini Rao",Raigad,276,1,877.43,Hibernating
+60728956,"Andrew Nigam",Sangli,389,1,877.89,Hibernating
+32564478,"Ekbal Dubey",Aurangabad,164,1,877.98,"Potential Loyalists"
+68939350,"Rachita Dhar",Thane,636,1,878.07,Hibernating
+97111119,"Ridhi Sekhon",Nagpur,508,1,878.07,Hibernating
+40117357,"Jai Murty",Thane,177,1,878.07,"Potential Loyalists"
+38709137,"Neha Gade",Sangli,351,1,878.48,Hibernating
+49833888,"Harini Raja",Thane,436,1,878.8,Hibernating
+92118758,"Yadavi Bhatt",Nanded,303,1,878.8,Hibernating
+5751638,"Xiti Wagle",Pune,391,2,881.94,Hibernating
+23380116,"Neelima Mody",Raigad,65,3,882.11,"Loyal Customers"
+88779806,"Ethan Taneja",Amravati,636,1,882.51,Hibernating
+85233498,"Arin Chad","Mumbai Suburban",466,1,886.34,Hibernating
+8241122,"Tristan Zachariah",Thane,164,4,889.72,"Loyal Customers"
+99594960,"Amaira Tak",Pune,378,1,890.82,Hibernating
+19771128,"Urvashi Bhandari",Thane,560,1,890.96,Hibernating
+51557673,"Faras Varughese",Sangli,260,1,890.96,Hibernating
+57102800,"Januja Verma",Nashik,151,3,892.15,"Loyal Customers"
+84986716,"Eta Hegde",Satara,292,1,893.04,Hibernating
+91791128,"Warda Mand","Mumbai Suburban",310,2,894.63,Hibernating
+42272393,"Anya Parmer",Amravati,320,1,896.32,Hibernating
+93127511,"Warinder Chandran",Amravati,439,2,897.92,Hibernating
+72889295,"Samuel Pal",Ahmednagar,144,3,898,"Loyal Customers"
+74515162,"Aarnav Parsa",Raigad,566,1,899.94,Hibernating
+21784094,"Lakshit Rai",Sangli,351,1,906.54,Hibernating
+37633848,"Samuel Banerjee",Pune,370,1,910.44,Hibernating
+56250563,"Anthony Tara","Mumbai Suburban",523,1,918.58,Hibernating
+58644651,"Gaurangi Vala",Sangli,274,3,920.19,"At Risk"
+25706121,"Baghyawati Toor",Ahmednagar,544,2,923.45,Hibernating
+73891999,"Vinaya Khatri","Mumbai Suburban",94,1,923.84,"Potential Loyalists"
+74572121,"Triveni Baral",Nagpur,255,1,925.65,Hibernating
+52048413,"Keya Balakrishnan",Pune,284,1,928.86,Hibernating
+82804543,"Yamini Thakkar",Amravati,72,2,930.84,"Loyal Customers"
+90753712,"Amruta Bhatt",Sangli,257,1,931.61,Hibernating
+6390687,"Shivansh Dasgupta",Pune,262,2,931.82,Hibernating
+52672659,"Isha Mand","Mumbai Suburban",266,1,932.61,Hibernating
+95768401,"Jyoti Pau",Amravati,58,2,934.17,"Loyal Customers"
+71905368,"Chameli Magar",Aurangabad,225,2,935.83,"Potential Loyalists"
+95873651,"Shivani Divan",Nagpur,398,3,936.02,"At Risk"
+37926207,"Pahal Chaudhary",Pune,401,1,936.98,Hibernating
+57658033,"Rajeshri Ramaswamy","Mumbai Suburban",562,2,940.72,Hibernating
+22161071,"Arunima Deol",Raigad,482,1,941.19,Hibernating
+72702075,"Veda Thaman",Nashik,291,1,941.19,Hibernating
+55693909,"Darsh Pandey",Pune,335,3,941.4,"At Risk"
+87450286,"Harish Bedi",Pune,282,1,942.37,Hibernating
+59677346,"Falak Reddy",Nanded,226,2,943.01,"Potential Loyalists"
+63083547,"Aarav Mander",Pune,83,2,943.55,"Loyal Customers"
+25081012,"Mohammed Oak",Pune,494,2,946.75,Hibernating
+6319646,"Rehaan Suresh",Pune,188,3,947.09,"Loyal Customers"
+59427862,"Hemani Lall",Aurangabad,496,1,948.06,Hibernating
+91144803,"Hemang Singhal",Pune,378,2,949.96,Hibernating
+27416314,"Anika Hari",Nashik,621,1,951.43,Hibernating
+65426878,"Frado Warrior",Satara,227,2,952.54,"Potential Loyalists"
+46023497,"Baljiwan Nagi",Pune,200,1,953.46,Promising
+96461062,"Udarsh Lal",Pune,643,1,958.02,Hibernating
+89051578,"Zinal Natarajan",Amravati,273,1,959.4,Hibernating
+8384106,"Urishilla Upadhyay",Satara,409,1,963.26,Hibernating
+32868927,"Anjali Lala",Kolhapur,160,1,963.26,"Potential Loyalists"
+29415527,"Abha Behl",Aurangabad,201,3,963.44,"Loyal Customers"
+72564495,"Urmi Badami",Nagpur,94,1,963.99,"Potential Loyalists"
+1655637,"Turvi Radhakrishnan",Nagpur,428,1,964.12,Hibernating
+75028268,"Pahal Malhotra",Amravati,482,1,966.1,Hibernating
+58505903,"Harinakshi Sibal",Nagpur,132,2,967.15,"Loyal Customers"
+89998489,"Logan Bhasin",Thane,630,1,968.94,Hibernating
+97928541,"Pratyush Peri",Pune,130,1,972.56,"Potential Loyalists"
+15796277,"Finn Pau",Pune,519,1,972.69,Hibernating
+51040116,"Inaya Pillai",Jalgaon,387,1,975.24,Hibernating
+31622158,"Omya Modi","Mumbai Suburban",163,1,975.24,"Potential Loyalists"
+3786105,"Ojas Sankaran",Nagpur,258,2,976.32,Hibernating
+34580200,"Unni Dara",Solapur,600,1,976.55,Hibernating
+51556553,"Hitesh Bakshi","Mumbai Suburban",232,1,976.55,Hibernating
+36517334,"Ria Dua",Nagpur,372,2,978.97,Hibernating
+22822088,"Baghyawati Wadhwa",Satara,65,1,979.26,"Potential Loyalists"
+76925460,"Tara Narasimhan",Sangli,150,1,979.99,"Potential Loyalists"
+44776601,"Krisha Sood",Thane,193,2,983.69,"Loyal Customers"
+70608515,"Aashi Behl",Nashik,323,2,984.78,Hibernating
+2188994,"Bimala Mitra",Nashik,225,1,986.38,Promising
+72359843,"Leena Kala",Pune,509,1,988.34,Hibernating
+50392139,"Zehaan Hayer",Aurangabad,392,1,988.34,Hibernating
+66440188,"Ira Radhakrishnan",Solapur,147,1,989.37,"Potential Loyalists"
+65221572,"Leela Bumb",Sangli,443,1,989.88,Hibernating
+93675757,"Geetika Mander",Pune,106,4,991.08,"Loyal Customers"
+89523804,"Girik Sangha",Kolhapur,649,1,994.56,Hibernating
+6668498,"Bimala Prakash",Amravati,97,2,997.74,"Loyal Customers"
+39717448,"Om Korpal",Ahmednagar,214,2,997.75,"Potential Loyalists"
+66252737,"Umang Bhavsar",Kolhapur,465,1,998.52,Hibernating
+23098216,"Ladli Chhabra",Nagpur,96,1,998.52,"Potential Loyalists"
+12277039,"Manthan Trivedi",Pune,175,4,1001.24,"Loyal Customers"
+88202341,"Jagrati Dubey",Sangli,502,2,1002.37,Hibernating
+59240916,"Ronith Murthy",Nanded,283,2,1006.66,Hibernating
+12088552,"Aditya Barman","Mumbai Suburban",600,2,1009.38,Hibernating
+773410,"Ladli Saha",Pune,140,1,1011.9,"Potential Loyalists"
+60319216,"Lohit Narasimhan",Sangli,505,2,1014.16,Hibernating
+95428692,"Janani Yohannan","Mumbai Suburban",299,2,1016.49,Hibernating
+83404008,"Pooja Chaudhary",Thane,141,2,1017.54,"Loyal Customers"
+97259564,"Watika Narayanan",Pune,199,2,1018.97,"Loyal Customers"
+67046342,"Sanya Chacko",Sangli,652,1,1021.98,Hibernating
+84572019,"Jagrati Baral",Nashik,63,2,1024.2,"Loyal Customers"
+60974181,"Hardik Kakar",Kolhapur,442,1,1028.82,Hibernating
+83155219,"Yauvani Chanda",Jalgaon,192,1,1028.82,Promising
+19581959,"Eesha Sahota","Mumbai Suburban",401,2,1029.79,Hibernating
+57770044,"Zarna Master",Nanded,113,2,1046.65,"Loyal Customers"
+70798876,"Amaira Sane","Mumbai Suburban",114,2,1048.14,"Loyal Customers"
+3096845,"Yashvi Chander",Kolhapur,421,2,1048.38,Hibernating
+92209869,"Bishakha Shah",Sangli,424,2,1048.75,Hibernating
+27971619,"Wriddhish Anne",Nashik,219,2,1054.07,"Potential Loyalists"
+33370343,"Yachana Bava",Jalgaon,521,1,1061.7,Hibernating
+27746432,"Eesha Rajagopal","Mumbai Suburban",507,1,1061.7,Hibernating
+20469626,"Tanish Ghose",Amravati,263,1,1061.7,Hibernating
+14272050,"Rajata Misra",Solapur,381,2,1063.42,Hibernating
+67302239,"Tanvi Bajaj",Aurangabad,166,1,1065.14,"Potential Loyalists"
+12090436,"Tripti Yogi",Jalgaon,95,1,1072.26,"Potential Loyalists"
+1588560,"Jeremiah Nath",Jalgaon,295,2,1072.9,Hibernating
+2414265,"Ayushman Bala",Nagpur,143,2,1074.09,"Loyal Customers"
+43518622,"Pooja Gole",Thane,214,2,1080.94,"Potential Loyalists"
+81906973,"Oliver Wagle",Pune,408,3,1086.5,"At Risk"
+85474732,"Waida Lanka",Aurangabad,605,1,1090.98,Hibernating
+94281220,"Teerth Balan",Solapur,194,2,1095.3,"Loyal Customers"
+72415263,"Dakshesh Varughese",Aurangabad,455,2,1098.05,Hibernating
+46828932,"Balveer De",Jalgaon,595,1,1101.24,Hibernating
+57896058,"Samuel Gara",Sangli,519,1,1101.24,Hibernating
+38615653,"Xiti Sachdeva",Ahmednagar,69,2,1102.49,"Loyal Customers"
+83964902,"Jeremiah Keer","Mumbai Suburban",262,1,1103.76,Hibernating
+27878182,"Qabil Lata",Sangli,68,2,1105.18,"Loyal Customers"
+77015367,"Oni Bhagat","Mumbai Suburban",461,2,1105.45,Hibernating
+52075070,"Vedika Muni",Satara,145,2,1105.5,"Loyal Customers"
+48160359,"Zehaan Sundaram",Aurangabad,378,2,1106.06,Hibernating
+47125914,"Yashoda Chacko",Aurangabad,361,2,1108.11,Hibernating
+14006996,"Saumya Rau",Nashik,278,2,1110.82,Hibernating
+23961725,"Zayyan Buch",Ahmednagar,385,1,1112.7,Hibernating
+32006907,"Mohammed Din","Mumbai Suburban",85,1,1112.7,"Potential Loyalists"
+73661993,"Elijah Verma","Mumbai Suburban",175,2,1120.1,"Loyal Customers"
+58170168,"Urmi Bansal",Pune,64,3,1120.8,"Loyal Customers"
+79135318,"Amaira Issac",Thane,388,3,1120.99,"At Risk"
+41146001,"Nirja Prasad",Pune,393,2,1122.63,Hibernating
+53076417,"Chaitanya Nayak","Mumbai Suburban",417,2,1123.66,Hibernating
+23996221,"Jackson Issac",Nanded,514,1,1124.04,Hibernating
+57765367,"Advika Sundaram",Nashik,301,2,1126.33,Hibernating
+28286754,"Bina Setty",Sangli,257,3,1132.09,"At Risk"
+65660660,"Arya Sodhi",Nanded,216,2,1132.38,"Potential Loyalists"
+68419593,"Sneha Sodhi","Mumbai Suburban",444,2,1140.03,Hibernating
+10225164,"Siya Parmer",Nagpur,198,2,1140.14,"Loyal Customers"
+72576730,"Girik Kala",Nashik,401,2,1140.53,Hibernating
+88312515,"Kiaan Chhabra",Satara,215,2,1143.58,"Potential Loyalists"
+1855421,"Jasmit Kibe",Satara,359,2,1149.06,Hibernating
+93730857,"Pratyush Goyal",Pune,144,2,1149.72,"Loyal Customers"
+96640716,"Yatan Varughese",Thane,131,2,1150.06,"Loyal Customers"
+94078407,"Praneel Baria",Satara,143,1,1152.44,"Potential Loyalists"
+90586443,"Baljiwan Pandey",Pune,115,2,1153.1,"Loyal Customers"
+91789216,"Rajeshri Rama","Mumbai Suburban",586,1,1154.26,Hibernating
+81229704,"Vamakshi Hari",Nanded,140,1,1154.26,"Potential Loyalists"
+40871915,"Alka Sandal",Aurangabad,460,2,1156.36,Hibernating
+80800079,"Shivani Barad",Solapur,166,2,1157.65,"Loyal Customers"
+4200802,"Chakrika Gaba",Nagpur,437,1,1157.7,Hibernating
+46563355,"Zehaan Srinivasan",Pune,94,2,1158.38,"Loyal Customers"
+26903313,"Chandresh Sandal",Aurangabad,221,2,1159.89,"Potential Loyalists"
+35782051,"Ekiya Mital",Nanded,93,2,1164.08,"Loyal Customers"
+61002154,"Ridhi Datta",Pune,607,1,1165.74,Hibernating
+8513589,"Ishaan Nayak",Nagpur,252,2,1165.86,Hibernating
+92636025,"Balendra Sidhu",Nagpur,527,2,1168.46,Hibernating
+53392567,"Darika Banerjee",Nashik,455,2,1173.96,Hibernating
+62816600,"Gagan Kumar","Mumbai Suburban",164,1,1176.66,"Potential Loyalists"
+47618810,"Ekalinga Mandal",Thane,480,2,1178.42,Hibernating
+45586151,"Pallavi Ram",Nagpur,206,3,1179.88,"Loyal Customers"
+72857290,"Krishna Aggarwal",Ahmednagar,270,2,1190.08,Hibernating
+36428139,"Hemani Ben",Nagpur,653,2,1190.43,Hibernating
+20496835,"Chandresh Panchal",Kolhapur,375,2,1192.36,Hibernating
+54799731,"Rushil Palan",Kolhapur,452,1,1192.65,Hibernating
+97191387,"Chavvi Bhatia",Kolhapur,249,1,1193.04,Hibernating
+26199489,"Aarna Gola",Pune,565,2,1194.35,Hibernating
+39418109,"Yahvi Kala",Aurangabad,234,2,1194.84,Hibernating
+44888581,"Rehaan Samra",Pune,95,2,1195.27,"Loyal Customers"
+4057678,"Brijesh Khalsa","Mumbai Suburban",93,2,1195.9,"Loyal Customers"
+10541231,"Dayita Yadav","Mumbai Suburban",73,2,1198,"Loyal Customers"
+5238055,"Chandani Dâ€™Alia",Nashik,180,3,1200.24,"Loyal Customers"
+25447967,"Udyati Sani",Satara,361,1,1202.76,Hibernating
+25221501,"Pratyush De",Pune,79,2,1208.54,"Loyal Customers"
+34768050,"Ekalinga Dixit",Pune,244,2,1208.93,Hibernating
+98691989,"Dakshesh Lala",Nagpur,205,2,1211.07,"Potential Loyalists"
+89986926,"Manya Barad",Nanded,94,3,1212.34,"Loyal Customers"
+26752630,"Nakul Gade",Ahmednagar,382,3,1222.37,"At Risk"
+84257716,"Yauvani Rajan",Nashik,319,1,1224.08,Hibernating
+4055790,"Noah Malhotra",Kolhapur,456,2,1231.56,Hibernating
+28280172,"Gaurang Dutta","Mumbai Suburban",102,1,1232.9,"Potential Loyalists"
+50781611,"Jeremiah Mallick",Nanded,174,3,1233.84,"Loyal Customers"
+14458150,"Kamya Ratta",Raigad,472,2,1235.4,Hibernating
+28499191,"Amara Patel",Satara,203,2,1236.93,"Potential Loyalists"
+76008165,"Hemangini Mutti",Nagpur,543,1,1245.62,Hibernating
+88111697,"Ronith Rajagopal",Kolhapur,87,1,1245.62,"Potential Loyalists"
+15931134,"Azaan Gara",Nagpur,374,2,1246.68,Hibernating
+29858395,"Patrick Rout",Jalgaon,406,1,1247.25,Hibernating
+85177880,"Aryan Sridhar",Sangli,84,1,1247.25,"Potential Loyalists"
+63858550,"Neha Balakrishnan",Solapur,192,2,1248.35,"Loyal Customers"
+46684081,"Darika Hans",Ahmednagar,325,1,1249.95,Hibernating
+21270783,"Aarna Vig",Nagpur,164,1,1249.95,"Potential Loyalists"
+13455530,"Yoshita Varty",Nagpur,325,3,1250.2,"At Risk"
+81088747,"Peter Wagle",Nashik,161,2,1251.08,"Loyal Customers"
+36675827,"Xiti Chowdhury",Aurangabad,272,2,1253.99,Hibernating
+57579640,"Sneha Amble",Satara,61,1,1255.44,"Potential Loyalists"
+97315135,"Bhavini Parikh",Jalgaon,193,2,1255.86,"Loyal Customers"
+16400639,"Anvi Dutta",Amravati,72,2,1256.23,"Loyal Customers"
+4758426,"Qushi Dash",Jalgaon,579,2,1256.56,Hibernating
+18889370,"Mason Atwal",Nanded,456,2,1258.55,Hibernating
+92583164,"Amruta Lad",Thane,94,1,1263.4,"Potential Loyalists"
+47503133,"Mitesh Rajan",Aurangabad,292,3,1264.85,"At Risk"
+54338574,"Yashodhara Gokhale",Nagpur,158,2,1265.54,"Loyal Customers"
+59197894,"Mitesh Saha",Thane,114,1,1266.42,"Potential Loyalists"
+12655794,"Teerth Mand",Sangli,504,1,1268.61,Hibernating
+3468355,"Chameli Subramanian",Nashik,216,1,1268.61,Promising
+4439806,"Balendra Sethi","Mumbai Suburban",254,3,1269.61,"At Risk"
+76377003,"Harsh Bhandari",Sangli,389,1,1270.68,Hibernating
+81528623,"Qasim Hans",Pune,575,2,1271.16,Hibernating
+91590001,"Nandini Bawa",Ahmednagar,63,2,1272.9,"Loyal Customers"
+20625627,"Hredhaan Prasad","Mumbai Suburban",572,2,1273.54,Hibernating
+46802633,"Champak Subramaniam",Nashik,73,2,1276.57,"Loyal Customers"
+75490147,"Parth Chad",Nagpur,127,2,1277.45,"Loyal Customers"
+85072416,"Brinda Sekhon",Nagpur,288,2,1283.99,Hibernating
+17929886,"Oscar Parekh",Raigad,139,2,1284.35,"Loyal Customers"
+43784632,"Adya Johal",Nagpur,134,3,1290.29,"Loyal Customers"
+39976965,"Dayamai Sawhney",Pune,197,2,1291.02,"Loyal Customers"
+25713335,"Ojas Sridhar",Thane,130,2,1294.63,"Loyal Customers"
+3100301,"Wazir Saini",Raigad,534,1,1296,Hibernating
+29265216,"Samuel Buch",Pune,500,1,1296,Hibernating
+3893903,"Bimala Sura",Thane,183,1,1296,Promising
+10830043,"Gabriel Iyer",Nashik,541,1,1300.4,Hibernating
+6853981,"Radhika Bahri",Nagpur,374,1,1300.4,Hibernating
+58942207,"Krisha Sama",Aurangabad,482,2,1300.58,Hibernating
+90745023,"Samarth Sathe",Aurangabad,422,4,1300.58,"At Risk"
+72667140,"Neelima Raj",Thane,480,1,1303.86,Hibernating
+31371112,"Osha Chad",Pune,243,2,1305.28,Hibernating
+10945990,"Frado Keer",Kolhapur,71,2,1306.13,"Loyal Customers"
+25585013,"Ishita Amble",Pune,342,3,1306.49,"At Risk"
+68475914,"Ishita Sarna",Kolhapur,581,2,1307.26,Hibernating
+71694275,"Samarth Wagle","Mumbai Suburban",350,3,1312.46,"At Risk"
+52215833,"Lipika Parmer",Ahmednagar,303,2,1312.98,Hibernating
+42432226,"Gaurang Mitra","Mumbai Suburban",139,2,1314.75,"Loyal Customers"
+30755306,"Divya Kakar",Aurangabad,230,1,1317.72,Hibernating
+72797175,"Aarush Ratti",Sangli,171,1,1320.57,"Potential Loyalists"
+34381941,"Oeshi Thaman",Aurangabad,489,1,1323.6,Hibernating
+16617201,"Ekaraj Bhandari",Sangli,236,1,1323.6,Hibernating
+5001749,"Dayamai Chanda",Raigad,93,2,1327.48,"Loyal Customers"
+79672044,"Jagdish Vora",Nashik,161,3,1327.98,"Loyal Customers"
+15599514,"Yashodhara Magar",Nashik,555,1,1329.51,Hibernating
+79726146,"Zaitra Vig",Nagpur,470,1,1329.51,Hibernating
+23676689,"Jagat Dhar",Thane,498,3,1335.54,"At Risk"
+58152923,"Amrita Babu",Solapur,424,1,1336.44,Hibernating
+37904682,"Krisha Shere",Satara,574,1,1343.1,Hibernating
+75632045,"Shivansh Sharaf",Nashik,72,2,1344.16,"Loyal Customers"
+11387110,"Om Sastry",Thane,351,1,1344.48,Hibernating
+12867472,"Ishanvi Tripathi",Sangli,249,2,1344.73,Hibernating
+82425179,"Gagan Patil",Solapur,270,3,1345.17,"At Risk"
+66354642,"Priya Behl",Amravati,118,2,1346.87,"Loyal Customers"
+4862761,"Maya Chatterjee",Thane,170,2,1349.84,"Loyal Customers"
+49869358,"Varenya Nigam",Sangli,208,1,1350.92,Promising
+35358395,"Hiral Kumar",Pune,148,3,1354.82,"Loyal Customers"
+43256928,"Gaurav Bhardwaj",Thane,219,3,1355.88,"Loyal Customers"
+96628029,"Zansi Kara",Aurangabad,110,2,1356.95,"Loyal Customers"
+21786873,"Balhaar Ramesh",Pune,182,2,1357.8,"Loyal Customers"
+27620326,"Chasmum Sahni",Sangli,338,2,1360.36,Hibernating
+51872499,"Nakul Banerjee","Mumbai Suburban",156,2,1366.72,"Loyal Customers"
+1697604,"Arjun Deep",Amravati,338,3,1371.42,"At Risk"
+56604077,"Yutika Pandit","Mumbai Suburban",126,2,1377.62,"Loyal Customers"
+45071436,"Gaurang Ratta",Satara,332,2,1378.01,Hibernating
+24988999,"Yashawini Goyal",Sangli,652,1,1380.16,Hibernating
+98211325,"Tristan Varkey",Pune,184,2,1390.06,"Loyal Customers"
+99784559,"Laban Chopra",Nanded,634,1,1395.06,Hibernating
+27381533,"Zayan Guha",Nagpur,453,1,1395.06,Hibernating
+6247821,"Mekhala Vora",Satara,84,3,1395.26,"Loyal Customers"
+77768189,"Ojas Sinha",Amravati,67,2,1395.32,"Loyal Customers"
+33651554,"Madhav Sridhar",Nagpur,95,2,1395.41,"Loyal Customers"
+24845814,"Harshil Shukla",Jalgaon,399,2,1399.76,Hibernating
+99729547,"Wridesh Saini",Satara,64,3,1400.56,"Loyal Customers"
+50630016,"Max Ranganathan",Raigad,192,2,1403.13,"Loyal Customers"
+32595806,"Radha Bhardwaj",Aurangabad,356,1,1405.08,Hibernating
+63349378,"William Sangha",Pune,425,1,1405.42,Hibernating
+77320193,"Aarush Das",Nagpur,316,1,1405.42,Hibernating
+75944533,"Garima Kohli",Raigad,72,1,1405.42,"Potential Loyalists"
+85658166,"Faraj Krish",Pune,135,2,1405.94,"Loyal Customers"
+10240052,"Gagan Kakar","Mumbai Suburban",120,2,1410.71,"Loyal Customers"
+10769994,"Tripti Tandon",Aurangabad,389,2,1411.26,Hibernating
+21697638,"Hredhaan Bhagat",Aurangabad,389,4,1415.02,"At Risk"
+12755730,"Indrajit Mahal",Kolhapur,252,3,1415.44,"At Risk"
+66710182,"Max Mallick",Thane,151,1,1418.16,"Potential Loyalists"
+45052594,"Harish Venkatesh","Mumbai Suburban",223,3,1418.82,"Loyal Customers"
+84448310,"Ati Lad",Thane,180,2,1418.96,"Loyal Customers"
+43990799,"Indrajit Singh",Pune,79,3,1423.35,"Loyal Customers"
+50105174,"Tanveer Baria",Kolhapur,580,2,1425.08,Hibernating
+43459807,"Charan Brahmbhatt","Mumbai Suburban",403,1,1425.12,Hibernating
+14255231,"Advika Taneja",Pune,199,2,1439.62,"Loyal Customers"
+55278329,"Nathaniel Mand",Nagpur,461,1,1441.9,Hibernating
+13197985,"Gaurika Balasubramanian",Kolhapur,134,1,1441.9,"Potential Loyalists"
+69353754,"Brijesh Choudhary","Mumbai Suburban",367,1,1444.84,Hibernating
+65396354,"Hemani Modi","Mumbai Suburban",227,1,1446.18,Promising
+38613642,"Ishani Pandya",Thane,244,3,1449,"At Risk"
+86636273,"Saksham Bora",Ahmednagar,164,2,1449.36,"Loyal Customers"
+79169760,"Benjamin Kant",Kolhapur,95,2,1449.43,"Loyal Customers"
+54885705,"David Date",Amravati,303,2,1451.3,Hibernating
+18140588,"Orinder Malhotra",Amravati,362,2,1452.27,Hibernating
+52409516,"Rehaan Jha",Pune,72,4,1458.34,"Loyal Customers"
+38613295,"Sai Panchal",Pune,312,1,1458.84,Hibernating
+9419030,"Thomas Doctor",Raigad,257,1,1458.84,Hibernating
+14479168,"Sai Sawhney",Thane,135,2,1458.86,"Loyal Customers"
+3282647,"Warda Pal",Sangli,347,2,1460.12,Hibernating
+96853930,"Jagvi Varty",Nashik,368,3,1461.58,"At Risk"
+43431724,"Jack Kalita",Aurangabad,430,2,1463.34,Hibernating
+87954926,"Yachana Mahal",Amravati,336,2,1464.18,Hibernating
+53538932,"Quincy Nanda",Nashik,242,2,1464.92,Hibernating
+19682060,"Hamsini Swamy",Pune,412,3,1469.17,"At Risk"
+34897081,"Kamala Dasgupta",Pune,213,2,1474.61,"Potential Loyalists"
+73061709,"Zinal Sundaram",Solapur,102,2,1477.85,"Loyal Customers"
+17390673,"Raghav Wali",Nanded,93,2,1478.16,"Loyal Customers"
+81377917,"Nachiket Panchal","Mumbai Suburban",304,1,1479.57,Hibernating
+75566105,"Dipta Doctor",Thane,542,2,1485.87,Hibernating
+87220860,"Yashvi Dua",Aurangabad,153,2,1492.47,"Loyal Customers"
+97770901,"Dhruv Krishna",Solapur,83,3,1494.56,"Loyal Customers"
+54797119,"Anusha Patel",Solapur,188,3,1494.83,"Loyal Customers"
+7378768,"Shravya Dada","Mumbai Suburban",452,2,1495.13,Hibernating
+73377004,"Dayamai Borah",Kolhapur,63,4,1498.33,"Loyal Customers"
+22112867,"Sanaya Chakrabarti","Mumbai Suburban",335,3,1501.32,"At Risk"
+58974323,"Reva Bhavsar",Nanded,219,2,1502.86,"Potential Loyalists"
+12814732,"Janya Soni",Pune,67,2,1514.07,"Loyal Customers"
+69632084,"Max Sandal",Amravati,127,2,1522.39,"Loyal Customers"
+29902416,"Falak Choudhry",Nagpur,236,3,1523.81,"At Risk"
+85340038,"Faris Oza",Nashik,379,2,1523.9,Hibernating
+87691707,"Radha Jha",Nashik,98,1,1524,"Potential Loyalists"
+27727819,"Lavanya Bhasin",Pune,473,2,1524.96,Hibernating
+34853377,"William Dutta",Solapur,137,3,1526.72,"Loyal Customers"
+64823226,"Vasudha Sheth",Ahmednagar,527,1,1531.52,Hibernating
+76604145,"Nidra Agate",Pune,384,1,1531.52,Hibernating
+31619915,"Joshua Trivedi",Kolhapur,379,1,1531.52,Hibernating
+44223796,"Bakhshi Lad",Nagpur,93,4,1532.5,"Loyal Customers"
+41181125,"Bimala Samra",Jalgaon,62,2,1535.26,"Loyal Customers"
+8073518,"Mekhala Pandit",Nagpur,563,1,1538.48,Hibernating
+52770036,"Lopa Bobal",Thane,351,3,1538.93,"At Risk"
+93321933,"Xalak Sangha",Pune,212,3,1538.93,"Loyal Customers"
+8351747,"Darika Kaul",Ahmednagar,464,3,1539.69,"At Risk"
+99301505,"Reyansh Wason",Kolhapur,122,3,1541.99,"Loyal Customers"
+41261495,"Faris Deol",Nagpur,113,2,1548,"Loyal Customers"
+90372221,"Rajeshri Hayre",Pune,415,2,1550.21,Hibernating
+13284996,"Irya Dayal",Sangli,626,1,1553.31,Hibernating
+55936462,"Upkaar Mahajan",Nagpur,276,1,1553.31,Hibernating
+72132838,"Yashvi Kashyap",Thane,235,2,1556.17,Hibernating
+69219122,"Varsha Varughese",Nagpur,389,2,1560.55,Hibernating
+34697768,"Omaja Oak",Nagpur,587,1,1562.16,Hibernating
+95269737,"Aarini Vora",Raigad,70,1,1562.16,"Potential Loyalists"
+11063505,"Garima Pillay",Nanded,65,2,1563.16,"Loyal Customers"
+44139071,"Lopa Padmanabhan",Sangli,359,2,1566.14,Hibernating
+91408854,"Warinder Virk",Thane,563,2,1566.22,Hibernating
+24745800,"Isaac Mutti","Mumbai Suburban",322,1,1571.34,Hibernating
+20122449,"Amaira Ahuja",Solapur,175,1,1571.34,"Potential Loyalists"
+63571453,"Praneel Saran",Nagpur,211,3,1572.79,"Loyal Customers"
+72495274,"Vasatika Amble",Satara,650,1,1573.7,Hibernating
+19275474,"Girik Hora",Thane,516,2,1575.31,Hibernating
+22738465,"Gabriel Oak","Mumbai Suburban",128,3,1578.63,"Loyal Customers"
+80761521,"Yashica Rama",Solapur,467,3,1581.69,"At Risk"
+22227829,"Rehaan Patla",Nagpur,270,2,1582.66,Hibernating
+65134271,"Ansh Singh",Jalgaon,231,3,1582.99,"At Risk"
+58214883,"Udant Grover",Kolhapur,246,2,1584.06,Hibernating
+70615775,"Abdul Narang",Kolhapur,116,2,1586.5,"Loyal Customers"
+61226835,"Owen Soni",Thane,337,1,1592.55,Hibernating
+16082651,"Amara Sundaram",Pune,175,2,1594.1,"Loyal Customers"
+19091057,"Kalpit Kohli",Nashik,261,3,1595.84,"At Risk"
+21779155,"Udant Upadhyay",Aurangabad,619,1,1597.71,Hibernating
+666589,"Kevin Bassi",Kolhapur,343,1,1597.71,Hibernating
+57213543,"Hema Natarajan",Satara,503,1,1598.92,Hibernating
+56441247,"Aashi Narula",Amravati,361,4,1602.42,"At Risk"
+82032191,"Benjamin Bhatnagar",Sangli,404,1,1603.62,Hibernating
+45659330,"Jackson Sandal",Kolhapur,297,3,1605.97,"At Risk"
+85218071,"Panini Mani","Mumbai Suburban",228,2,1606.26,"Potential Loyalists"
+52001314,"Libni Manda",Nagpur,375,2,1608.12,Hibernating
+38808614,"Xavier Shetty",Sangli,330,2,1609.12,Hibernating
+6812439,"Vasana Mand",Amravati,169,3,1612.32,"Loyal Customers"
+57892837,"Thomas Bail",Pune,285,3,1614.05,"At Risk"
+85354059,"Anamika Dugar",Amravati,209,4,1618.4,"Loyal Customers"
+71607166,"Inaya Sama",Nashik,59,2,1618.99,"Loyal Customers"
+41494867,"Kalpit Gulati",Thane,336,2,1624.7,Hibernating
+91024604,"Manbir Devan",Jalgaon,126,3,1630.43,"Loyal Customers"
+31076002,"Urvi Wali",Thane,125,3,1630.52,"Loyal Customers"
+11082181,"Pratyush Munshi",Kolhapur,314,1,1632.76,Hibernating
+84929351,"Charvi Kala",Pune,308,1,1632.76,Hibernating
+73679086,"Tarak Divan",Amravati,172,1,1635,"Potential Loyalists"
+59620534,"Oeshi Sethi",Raigad,133,4,1635.82,"Loyal Customers"
+66140659,"Omya Iyengar",Thane,531,1,1636.47,Hibernating
+191616,"Brijesh Tata",Nanded,222,2,1638.03,"Potential Loyalists"
+87889031,"Baghyawati Nair",Solapur,261,2,1638.52,Hibernating
+6867315,"Yash Lata","Mumbai Suburban",377,2,1640.72,Hibernating
+35988028,"Tejas Char","Mumbai Suburban",340,4,1641.35,"At Risk"
+2391900,"Nisha Gokhale",Aurangabad,542,1,1641.8,Hibernating
+2848415,"Anika Raja","Mumbai Suburban",351,1,1641.8,Hibernating
+89811984,"Saumya Yadav",Thane,257,1,1641.8,Hibernating
+16436359,"Yashica Ramesh",Nagpur,161,2,1643.56,"Loyal Customers"
+74762653,"Varenya Sama",Raigad,205,1,1645.26,Promising
+65368179,"Ati Iyer",Raigad,113,1,1645.26,"Potential Loyalists"
+56352626,"Liam Palan","Mumbai Suburban",477,1,1648.41,Hibernating
+69749541,"Ayush Amble",Nagpur,387,1,1648.41,Hibernating
+35812567,"Xalak Sood",Pune,310,1,1648.41,Hibernating
+14944819,"Triya Patla",Pune,375,2,1648.62,Hibernating
+26863280,"Aryan Dewan",Satara,151,2,1651.18,"Loyal Customers"
+57063557,"Vaishnavi Srinivas",Aurangabad,498,1,1652.42,Hibernating
+72942753,"Alka Pal",Nagpur,218,1,1652.42,Promising
+87641623,"Isaac Rattan",Pune,192,2,1654.17,"Loyal Customers"
+81102955,"Pushti Naidu",Ahmednagar,542,1,1655.64,Hibernating
+76864442,"Yashasvi Srinivas",Pune,347,1,1655.64,Hibernating
+88843865,"Mitesh Chaudry",Ahmednagar,492,1,1656.6,Hibernating
+26592009,"Michael Dhingra",Solapur,192,1,1656.6,Promising
+51174875,"Sara Prasad",Thane,74,2,1662.26,"Loyal Customers"
+6291143,"Banjeet Oak","Mumbai Suburban",194,2,1666.2,"Loyal Customers"
+54748429,"Darsh More",Pune,109,2,1668.16,"Loyal Customers"
+43980719,"Unni Pillai","Mumbai Suburban",146,1,1669.05,"Potential Loyalists"
+99406165,"Yadavi Tiwari",Nagpur,593,2,1673.25,Hibernating
+119099,"Zansi Parsa",Pune,222,3,1675,"Loyal Customers"
+77085443,"Prisha Nadkarni",Pune,411,2,1677.98,Hibernating
+36578947,"Ekansh Madan",Jalgaon,61,2,1681.77,"Loyal Customers"
+5277675,"Vansha Deol",Pune,452,2,1686.9,Hibernating
+61522288,"Gunbir Kala",Amravati,159,2,1689.76,"Loyal Customers"
+55552600,"Baljiwan Nagar",Pune,499,1,1690.35,Hibernating
+2558646,"Vyanjana Dara",Sangli,264,3,1692.04,"At Risk"
+74038361,"Vasatika Lanka",Amravati,260,2,1692.4,Hibernating
+50229203,"Rushil Dhingra",Amravati,69,2,1697.66,"Loyal Customers"
+18035010,"Vrishti Chakrabarti",Thane,136,2,1698.5,"Loyal Customers"
+49241309,"Pahal Palla",Pune,304,2,1699.49,Hibernating
+66023110,"Joshua Mishra",Ahmednagar,333,3,1700.95,"At Risk"
+91614690,"Chaman Yohannan",Thane,594,1,1704.04,Hibernating
+60495351,"Henry Rana",Amravati,169,3,1704.62,"Loyal Customers"
+91448742,"Henry Badal",Thane,197,3,1705.61,"Loyal Customers"
+54877984,"Ubika Basak",Kolhapur,261,2,1706.74,Hibernating
+12184293,"Dayita Mand",Nashik,498,1,1706.82,Hibernating
+86487478,"Ojas Gour",Jalgaon,261,2,1707.49,Hibernating
+38969732,"Manthan Chana",Kolhapur,101,4,1708.9,"Loyal Customers"
+54347213,"Devansh Prasad",Ahmednagar,249,2,1709.46,Hibernating
+9551011,"Idika Chand",Pune,477,1,1713.78,Hibernating
+49756591,"Madhav Murthy",Ahmednagar,312,3,1713.79,"At Risk"
+97033691,"Aarini Muni",Nagpur,227,3,1714.79,"Loyal Customers"
+50045027,"Yashvi Bajaj",Sangli,454,1,1724.56,Hibernating
+25287111,"Lakshmi Ratti",Thane,257,1,1728.66,Hibernating
+53399500,"Libni Sinha","Mumbai Suburban",121,1,1728.66,"Potential Loyalists"
+95334407,"Krish Sunder",Thane,198,2,1730.43,"Loyal Customers"
+81757554,"Yagnesh Nadkarni",Nagpur,233,4,1732.98,"At Risk"
+60698094,"Matthew Bhatti",Nagpur,207,3,1735.8,"Loyal Customers"
+9048817,"Bhavika Banik",Solapur,283,1,1738.44,Hibernating
+42465414,"Ria Mallick",Satara,164,2,1748.28,"Loyal Customers"
+91973128,"Advik Hayre",Nagpur,461,1,1749.56,Hibernating
+75464725,"Chavvi Sibal",Nagpur,391,2,1754.81,Hibernating
+14275043,"Tanvi Lala",Pune,253,1,1754.86,Hibernating
+77086074,"Ekantika Mannan",Ahmednagar,167,1,1754.86,"Potential Loyalists"
+83348353,"Eta Dutt",Nagpur,552,1,1755.96,Hibernating
+85088479,"Tanvi Magar",Aurangabad,444,1,1755.96,Hibernating
+57207678,"Yashodhara Mishra",Thane,195,1,1755.96,Promising
+67749649,"Oviya Mitra",Sangli,400,1,1757.6,Hibernating
+45868300,"Isha Sheth",Kolhapur,209,3,1757.93,"Loyal Customers"
+59890331,"Raagini Badal",Satara,117,3,1760.32,"Loyal Customers"
+23126657,"Ekiya Sekhon",Thane,501,2,1763.79,Hibernating
+53557741,"Robert Shroff",Nanded,315,1,1765.02,Hibernating
+43307488,"Jagrati Prabhu",Nagpur,240,1,1765.02,Hibernating
+85198177,"Charita Comar",Thane,58,4,1767.74,"Loyal Customers"
+19523014,"Neha Shroff",Nagpur,69,3,1769.2,"Loyal Customers"
+18170800,"Anamika Sur","Mumbai Suburban",589,1,1774.96,Hibernating
+33608451,"Lohit Dugar",Solapur,565,1,1774.96,Hibernating
+55472026,"Urishilla Bhatnagar",Pune,107,2,1775.57,"Loyal Customers"
+4606533,"Anusha Bhagat",Nagpur,529,1,1776.32,Hibernating
+96795047,"Osha Desai",Aurangabad,104,3,1776.78,"Loyal Customers"
+93617659,"Nikita Ramanathan",Satara,227,3,1778.22,"Loyal Customers"
+19145354,"Shivani Deo",Ahmednagar,189,1,1783.2,Promising
+44557943,"Megha Dâ€™Alia",Jalgaon,482,2,1784.49,Hibernating
+62068277,"Zarna Shetty",Aurangabad,258,3,1786.77,"At Risk"
+75640174,"Advik Bhakta",Pune,93,2,1789.41,"Loyal Customers"
+48167795,"Charita Kapoor",Pune,120,2,1790.16,"Loyal Customers"
+81994445,"Imaran Jha",Kolhapur,103,2,1790.62,"Loyal Customers"
+3483295,"Maya Nath","Mumbai Suburban",296,1,1793.73,Hibernating
+82989313,"Finn Ghose",Nanded,63,3,1794.16,"Loyal Customers"
+95590889,"Janani Purohit",Ahmednagar,603,1,1796.49,Hibernating
+84826389,"Alexander Peri",Raigad,547,1,1796.49,Hibernating
+91130614,"Rayaan Seth",Pune,409,2,1798.84,Hibernating
+30455484,"Lajita Ravel",Ahmednagar,208,3,1802.36,"Loyal Customers"
+79630614,"Nikita Misra",Sangli,207,2,1808.1,"Potential Loyalists"
+16359370,"Harsh Gaba",Nanded,382,1,1813.08,Hibernating
+48765625,"Aradhana Ganguly",Aurangabad,183,1,1813.08,Promising
+81200164,"Zehaan Chaudhry",Nagpur,283,2,1814.96,Hibernating
+68661619,"Chaaya Manne",Pune,198,2,1816.65,"Loyal Customers"
+81763298,"Laban Kumar",Pune,93,2,1817.75,"Loyal Customers"
+3002538,"Sanya Sule",Raigad,130,2,1819.86,"Loyal Customers"
+86995126,"Bimala Bhattacharyya",Raigad,85,3,1825.7,"Loyal Customers"
+41168392,"Sneha Rajagopalan",Solapur,83,2,1828.98,"Loyal Customers"
+6617417,"Pavani Talwar",Nanded,200,1,1829.76,Promising
+98144693,"Varenya Ahluwalia",Solapur,82,1,1829.76,"Potential Loyalists"
+50968312,"Idika Chaudhry",Satara,294,3,1833.86,"At Risk"
+99772709,"Xiti Jaggi",Amravati,90,3,1834.69,"Loyal Customers"
+60210778,"Upasna Bhasin",Ahmednagar,289,1,1836.12,Hibernating
+90919603,"Priya Chaudry",Nashik,144,3,1836.18,"Loyal Customers"
+36400756,"Rayaan Nayak",Nagpur,188,3,1836.94,"Loyal Customers"
+59909004,"Indali Master",Thane,196,1,1837.16,Promising
+8383197,"Nikita Ravi",Kolhapur,77,2,1837.94,"Loyal Customers"
+95001589,"Dayamai Bhasin",Pune,219,2,1839.59,"Potential Loyalists"
+50518311,"Arunima Tak",Pune,354,2,1839.76,Hibernating
+32500305,"Ridhi Khatri",Jalgaon,328,2,1841.7,Hibernating
+78678612,"Kritika Padmanabhan",Pune,102,3,1843.02,"Loyal Customers"
+78725001,"David Thaker",Pune,257,4,1845.23,"At Risk"
+9796585,"Damini Jha",Pune,64,2,1847.28,"Loyal Customers"
+76438648,"Faraj Radhakrishnan",Solapur,531,1,1847.68,Hibernating
+15043066,"Bakhshi Majumdar",Thane,635,1,1849.35,Hibernating
+71767248,"Shivani Khurana",Aurangabad,566,1,1849.35,Hibernating
+31776996,"Bhavya Shankar",Nanded,261,4,1850.19,"At Risk"
+92038780,"Geetika Bansal",Nanded,237,2,1850.55,Hibernating
+47822591,"Hema Bahri",Thane,612,1,1851.3,Hibernating
+26303194,"Janaki Parsa",Kolhapur,74,4,1857.3,"Loyal Customers"
+81533356,"Gauri Lala",Thane,361,3,1857.77,"At Risk"
+70589930,"Sai Taneja",Nagpur,401,3,1858.22,"At Risk"
+211163,"Hiral Baral",Thane,206,3,1859.08,"Loyal Customers"
+11254582,"Caleb Krish",Nanded,257,3,1860.61,"At Risk"
+88553721,"Vritti Mangat","Mumbai Suburban",78,3,1860.81,"Loyal Customers"
+49117070,"Pavani Lala",Nanded,127,1,1863.22,"Potential Loyalists"
+10729474,"Gautami Pingle","Mumbai Suburban",579,2,1865.03,Hibernating
+1507408,"Kai Gara",Ahmednagar,459,3,1865.26,"At Risk"
+8164639,"Pushti Dhillon",Sangli,232,2,1866.22,Hibernating
+21577948,"Madhav Johal",Thane,569,3,1867.1,"At Risk"
+3408982,"Tripti Chakraborty",Aurangabad,117,4,1870.35,"Loyal Customers"
+21461764,"Nandini Bassi",Nashik,186,4,1871.94,"Loyal Customers"
+2361575,"Aarnav Seth",Raigad,144,2,1873.35,"Loyal Customers"
+77306672,"Bina Seshadri","Mumbai Suburban",323,1,1873.96,Hibernating
+48158494,"Hamsini Choudhury",Satara,599,2,1875.09,Hibernating
+5540556,"Lakshit Balan",Ahmednagar,88,4,1876.09,"Loyal Customers"
+84848018,"Jackson Roy",Amravati,246,3,1877.46,"At Risk"
+75984768,"Dev Deshpande",Jalgaon,334,2,1879,Hibernating
+38694209,"Harinakshi Patla","Mumbai Suburban",459,1,1879.1,Hibernating
+53815931,"Praneel Sekhon","Mumbai Suburban",409,1,1879.1,Hibernating
+87984862,"Qasim Kant",Ahmednagar,315,1,1879.1,Hibernating
+55028958,"Pavani Yadav",Jalgaon,319,3,1880.34,"At Risk"
+21677923,"Lipika Mukhopadhyay",Sangli,210,3,1881.23,"Loyal Customers"
+53624677,"Varenya Ganesh",Amravati,105,3,1883.16,"Loyal Customers"
+80954112,"Irya Rana",Thane,580,1,1884.74,Hibernating
+22571994,"Lakshit Bassi",Nashik,657,1,1892.52,Hibernating
+69908484,"Kevin Sachar",Amravati,143,3,1892.76,"Loyal Customers"
+84119685,"Harish Aurora",Nagpur,63,2,1893.95,"Loyal Customers"
+84456355,"Avi Ratti",Nagpur,311,3,1894.62,"At Risk"
+3730316,"Ishanvi Shankar",Nagpur,80,3,1895.56,"Loyal Customers"
+59222551,"Urmi Parekh",Nashik,478,1,1895.9,Hibernating
+31923338,"Ishwar Goyal",Raigad,113,2,1898.56,"Loyal Customers"
+43519553,"Lekha Swamy",Sangli,218,1,1902.54,Promising
+73392739,"Chaitaly Kakar",Nagpur,244,3,1908.54,"At Risk"
+33544355,"Aarnav Nayak",Thane,368,2,1915.94,Hibernating
+28350645,"Alka Srinivasan",Nagpur,239,2,1916.35,Hibernating
+188838,"Idika Basu","Mumbai Suburban",317,2,1916.44,Hibernating
+76533277,"Bakhshi Kuruvilla",Nagpur,357,2,1917.17,Hibernating
+70459847,"Krish Shankar",Nagpur,194,2,1917.53,"Loyal Customers"
+75289676,"Yashica Borra","Mumbai Suburban",252,2,1920.27,Hibernating
+45323391,"Viraj Kota",Kolhapur,178,3,1922.9,"Loyal Customers"
+5712468,"Zinal Shan",Jalgaon,96,2,1927.16,"Loyal Customers"
+42589311,"Yadavi Uppal",Solapur,255,2,1930.69,Hibernating
+33871107,"Aarav Rout",Ahmednagar,214,3,1931.3,"Loyal Customers"
+46686696,"Wazir Seth",Nagpur,76,3,1935.5,"Loyal Customers"
+60275891,"Anmol Chandra",Pune,378,1,1937.88,Hibernating
+6992801,"Yochana Nagy",Pune,228,1,1937.88,Hibernating
+10789681,"Anvi Rajan","Mumbai Suburban",226,1,1937.88,Promising
+27604184,"Tripti Nadig",Nagpur,142,5,1939.79,"Loyal Customers"
+79764458,"Bhavani Kant",Satara,59,5,1942.48,"Loyal Customers"
+89531595,"Balvan Bera",Kolhapur,212,4,1943.25,"Loyal Customers"
+98540377,"Brinda Datta",Thane,158,4,1944.24,"Loyal Customers"
+74548003,"Falan Dhillon",Satara,361,1,1945.38,Hibernating
+6335221,"Lajita Loyal",Thane,174,2,1945.56,"Loyal Customers"
+7333934,"Om Chand",Sangli,252,3,1947.76,"At Risk"
+77618011,"Bhavna Bath",Ahmednagar,357,1,1950.6,Hibernating
+59518795,"Wazir Sandal",Nagpur,153,3,1951.02,"Loyal Customers"
+94713625,"Samar Deol",Solapur,355,2,1951.57,Hibernating
+15484407,"Saksham Kaur",Ahmednagar,72,3,1952.88,"Loyal Customers"
+12302179,"Nikita Nagi",Thane,510,1,1953.1,Hibernating
+60371334,"Shaurya Kuruvilla",Solapur,325,2,1954.29,Hibernating
+22076522,"Chaaya Andra",Amravati,106,4,1954.45,"Loyal Customers"
+98709982,"Dhruv Kalita",Thane,291,2,1959.21,Hibernating
+16785724,"Indali Majumdar",Aurangabad,376,3,1959.8,"At Risk"
+55094848,"Michael Sarraf",Jalgaon,250,1,1959.98,Hibernating
+45033270,"Manan Chandran",Raigad,141,1,1959.98,"Potential Loyalists"
+99714944,"Bhanumati Chauhan",Pune,144,3,1961.23,"Loyal Customers"
+57505804,"Zinal Padmanabhan",Solapur,98,3,1961.6,"Loyal Customers"
+98152679,"Geetika Arora",Raigad,312,2,1968.94,Hibernating
+51341672,"Aarna Mital",Ahmednagar,95,3,1971.6,"Loyal Customers"
+20238921,"Shivani Kumer",Thane,368,4,1972.39,"At Risk"
+39959491,"Damini Gandhi",Nagpur,100,1,1973.4,"Potential Loyalists"
+243838,"Sudiksha Nagar",Thane,393,3,1975.12,"At Risk"
+8361353,"Pahal Kibe",Jalgaon,279,2,1979.41,Hibernating
+54837637,"Nathaniel Som",Thane,450,1,1979.76,Hibernating
+85490177,"Jonathan Shukla",Aurangabad,140,1,1979.76,"Potential Loyalists"
+5043760,"Chatresh Dara",Thane,243,2,1981.02,Hibernating
+74694186,"Nisha Jhaveri",Nashik,213,2,1982.17,"Potential Loyalists"
+41494517,"Maya Dara",Pune,460,2,1982.21,Hibernating
+64197854,"Krishna Ramanathan",Pune,289,3,1983.46,"At Risk"
+1342184,"Girish Sem",Satara,463,2,1983.89,Hibernating
+30979436,"Diya Chaudry","Mumbai Suburban",80,2,1985.52,"Loyal Customers"
+57392064,"Lavanya Jain",Jalgaon,258,4,1988.8,"At Risk"
+96171594,"Pratyush Tak",Raigad,239,1,1991.96,Hibernating
+21809858,"Ekansh Seshadri",Nashik,64,2,1998.95,"Loyal Customers"
+82918668,"Harita Nagy",Ahmednagar,196,2,2002.79,"Loyal Customers"
+75474920,"Ojas Wali",Pune,341,2,2003.6,Hibernating
+10418604,"Xavier Agrawal",Thane,273,3,2006.08,"At Risk"
+6756256,"Ijaya Goel",Thane,198,3,2011.52,"Loyal Customers"
+96373206,"Garima Magar",Nagpur,137,2,2012.04,"Loyal Customers"
+954629,"Fiyaz Mand",Ahmednagar,595,1,2014.65,Hibernating
+80858127,"Rachana Chaudhry",Pune,330,1,2015.04,Hibernating
+62541176,"Yutika Andra",Solapur,254,1,2015.04,Hibernating
+13581527,"Jhalak Kalla","Mumbai Suburban",206,3,2018.06,"Loyal Customers"
+59769142,"Pooja Bajaj",Ahmednagar,110,2,2020.92,"Loyal Customers"
+37802267,"Lipika Jha",Sangli,442,1,2026.38,Hibernating
+33295496,"Imaran Chaudry",Thane,98,1,2026.38,"Potential Loyalists"
+1200365,"Avni Mistry",Nanded,137,2,2030.11,"Loyal Customers"
+68692574,"Bachittar Wagle",Nanded,182,2,2034.18,"Loyal Customers"
+63339001,"Viraj Bhandari",Nashik,180,3,2036.62,"Loyal Customers"
+50899600,"Frado Arya",Solapur,167,4,2039.79,"Loyal Customers"
+77345018,"Bishakha Lanka",Solapur,105,2,2041.56,"Loyal Customers"
+43799224,"Vasatika Agate",Raigad,70,2,2043.55,"Loyal Customers"
+98687927,"Yachana Brar",Nashik,69,3,2045.9,"Loyal Customers"
+76359458,"Yahvi Sule","Mumbai Suburban",215,3,2046.61,"Loyal Customers"
+82948843,"Nathan Seth",Raigad,361,2,2046.69,Hibernating
+23844919,"Jagvi Bhatt",Nagpur,153,2,2050.73,"Loyal Customers"
+24043135,"Edhitha Bassi",Nagpur,157,3,2050.88,"Loyal Customers"
+72489544,"Sanaya Joshi",Aurangabad,261,3,2055.32,"At Risk"
+12988801,"Darika Verma",Kolhapur,325,2,2066.13,Hibernating
+24633671,"Manan Buch","Mumbai Suburban",305,2,2068.9,Hibernating
+13494314,"Eesha Nadig",Nagpur,176,2,2068.96,"Loyal Customers"
+73098723,"Abhiram Khare",Pune,588,1,2070.24,Hibernating
+40305293,"Tejas Parmer",Kolhapur,205,3,2078.25,"Loyal Customers"
+35885052,"Aadhya Ravi",Aurangabad,98,2,2079.38,"Loyal Customers"
+35349582,"Raksha Kalla",Nagpur,173,2,2083.53,"Loyal Customers"
+26912171,"Jagat Banerjee",Thane,139,2,2087.06,"Loyal Customers"
+35402531,"Eta Gola",Amravati,124,2,2087.22,"Loyal Customers"
+94033330,"Prisha Tella",Raigad,87,4,2087.37,"Loyal Customers"
+60062501,"Anirudh Mistry",Satara,218,2,2087.49,"Potential Loyalists"
+17341194,"Faras Kaul",Jalgaon,315,2,2090.96,Hibernating
+22293666,"Gopal Kumar",Sangli,167,2,2091.6,"Loyal Customers"
+26245432,"Darika Konda",Raigad,362,2,2094.4,Hibernating
+96806748,"Qabil Nath",Jalgaon,168,2,2095.46,"Loyal Customers"
+68714053,"Max Boase",Nashik,501,2,2099.73,Hibernating
+81346291,"Yashasvi Acharya",Kolhapur,306,2,2100.39,Hibernating
+44928499,"Aarav Andra",Kolhapur,532,2,2102.11,Hibernating
+10951674,"Anmol Lad",Nanded,272,2,2103.5,Hibernating
+89617089,"Kamala Apte",Nagpur,223,3,2104.57,"Loyal Customers"
+58979427,"Kiaan Wason","Mumbai Suburban",89,2,2105.52,"Loyal Customers"
+87669943,"Ikshita Rajagopalan",Satara,355,2,2107.74,Hibernating
+96042320,"Jagdish Ray",Nagpur,569,1,2108.13,Hibernating
+67310893,"Idika Patla",Solapur,209,3,2108.35,"Loyal Customers"
+21409946,"Ayushman Agrawal",Pune,89,3,2110.87,"Loyal Customers"
+57642258,"Gunbir Dutt",Pune,129,3,2111.34,"Loyal Customers"
+4789829,"Balvan Shah",Solapur,307,2,2116.21,Hibernating
+38671747,"Falan Acharya",Kolhapur,415,2,2117.82,Hibernating
+62679120,"Ekansh Padmanabhan",Aurangabad,305,3,2117.84,"At Risk"
+40277444,"Damyanti Acharya",Amravati,242,3,2117.98,"At Risk"
+60561655,"Rohan Palla",Sangli,366,2,2118.45,Hibernating
+84993732,"Henry Modi",Pune,109,2,2121.9,"Loyal Customers"
+74174956,"Hemani Dâ€™Alia",Solapur,243,3,2123.45,"At Risk"
+95858939,"Chakrika Shroff",Nanded,136,2,2124.36,"Loyal Customers"
+95018817,"Ucchal Bajaj",Pune,492,2,2124.96,Hibernating
+59252433,"Vincent Raval",Kolhapur,99,4,2126.87,"Loyal Customers"
+91228580,"Ojasvi Yadav",Nanded,638,1,2127.24,Hibernating
+63870636,"Darpan Bhatia","Mumbai Suburban",546,1,2127.24,Hibernating
+46564935,"Ranbir Hegde",Satara,386,1,2127.24,Hibernating
+59345983,"Liam Sagar",Nagpur,330,1,2127.24,Hibernating
+35826539,"Widisha Kapur",Nagpur,466,3,2127.4,"At Risk"
+469006,"Shivansh Loyal",Raigad,219,3,2128.66,"Loyal Customers"
+63948546,"Samesh Dass",Sangli,208,3,2129.28,"Loyal Customers"
+57474553,"Damini Sule",Nashik,68,2,2132.2,"Loyal Customers"
+17287733,"Balhaar Chaudhari",Nagpur,240,2,2135.91,Hibernating
+41972994,"Lila Khanna",Solapur,324,2,2140.31,Hibernating
+2928026,"Vrishti Basak",Nagpur,381,1,2147.16,Hibernating
+94404245,"Quincy Chauhan",Pune,124,1,2147.16,"Potential Loyalists"
+82169898,"Bhavna Pau",Nagpur,145,3,2150.14,"Loyal Customers"
+65895091,"Chaitaly Shere",Ahmednagar,294,3,2150.32,"At Risk"
+73639935,"Urvi Deo",Satara,115,2,2150.75,"Loyal Customers"
+78394303,"Alexander Kata",Nagpur,278,3,2156.18,"At Risk"
+34655710,"Abeer Ravel","Mumbai Suburban",151,3,2158.55,"Loyal Customers"
+87200291,"Anya Panchal",Nanded,203,3,2161.44,"Loyal Customers"
+74833221,"Agastya Saran","Mumbai Suburban",370,1,2162.85,Hibernating
+99412119,"Samarth Sachar",Aurangabad,206,1,2162.85,Promising
+43860025,"Nidhi Baria",Pune,451,2,2164.35,Hibernating
+50652909,"Meera Jain",Thane,437,1,2174.52,Hibernating
+14294171,"Ikshita Bava","Mumbai Suburban",67,1,2174.52,"Potential Loyalists"
+64846124,"Anusha Sagar",Ahmednagar,273,1,2179.23,Hibernating
+94529626,"Gavin Kaur",Thane,303,3,2179.69,"At Risk"
+28428852,"Libni Dada",Pune,234,3,2180.01,"At Risk"
+69242672,"Ranveer Sheth",Nashik,105,2,2182.02,"Loyal Customers"
+16448993,"Chakradev Krishnan",Solapur,487,1,2186.19,Hibernating
+51034600,"Ubika Borah",Nagpur,121,2,2186.97,"Loyal Customers"
+89886179,"Ladli Shah",Amravati,276,2,2187.03,Hibernating
+24456825,"Vansha Khurana",Nagpur,423,2,2190.21,Hibernating
+3588443,"Yashica Pingle",Kolhapur,93,2,2191.06,"Loyal Customers"
+31084686,"Jai Ramaswamy",Satara,105,2,2196.33,"Loyal Customers"
+25770577,"Janya Chhabra",Nashik,280,3,2197.63,"At Risk"
+81940369,"Nilima Chaudhuri",Thane,494,2,2199.27,Hibernating
+73363613,"Aradhana Bala",Aurangabad,149,4,2209.18,"Loyal Customers"
+13871547,"Anthony Dhawan",Thane,284,2,2209.77,Hibernating
+64316806,"Yadavi Bhagat",Thane,127,3,2212.62,"Loyal Customers"
+19375332,"Udarsh Rao",Kolhapur,95,2,2214.56,"Loyal Customers"
+91382237,"Yashasvi Prasad",Jalgaon,245,3,2214.82,"At Risk"
+71411879,"Aarav Mukherjee",Satara,625,1,2215.38,Hibernating
+26432512,"Warhi Iyer",Nagpur,554,1,2215.38,Hibernating
+63624332,"Krisha Zachariah",Ahmednagar,255,1,2215.38,Hibernating
+92091019,"Kai Subramanian",Aurangabad,607,1,2216.22,Hibernating
+11493300,"Yatan Bedi",Nashik,477,1,2216.22,Hibernating
+87213891,"Janani Malhotra",Aurangabad,418,1,2216.22,Hibernating
+70084516,"Ishaan Baria",Nashik,298,1,2216.22,Hibernating
+14330483,"Vasatika Konda",Raigad,145,2,2218.16,"Loyal Customers"
+96629258,"Liam Joshi",Ahmednagar,83,3,2219.05,"Loyal Customers"
+72263318,"Reyansh Sankar",Thane,192,2,2220.65,"Loyal Customers"
+35554129,"Darika Natarajan",Amravati,147,2,2222.28,"Loyal Customers"
+85626346,"Isaiah Gera",Solapur,317,4,2222.89,"At Risk"
+37245065,"Ishani Dhillon",Solapur,113,2,2224.73,"Loyal Customers"
+4386273,"Jagrati Sengupta",Kolhapur,135,3,2225.1,"Loyal Customers"
+45314389,"Amaira Subramanian",Kolhapur,91,2,2229.68,"Loyal Customers"
+76917159,"Hiral Arya",Pune,102,5,2230.22,"Loyal Customers"
+40858753,"Samaksh Sharma","Mumbai Suburban",150,2,2232.2,"Loyal Customers"
+57956497,"Reva Sahota","Mumbai Suburban",382,2,2234.32,Hibernating
+97150234,"Ishaan Brahmbhatt",Pune,245,1,2239.23,Hibernating
+79369660,"Bahadurjit Doctor",Satara,148,2,2240.34,"Loyal Customers"
+19080489,"Reva Sha",Nashik,266,2,2242.87,Hibernating
+10663246,"Madhav Chana",Raigad,214,2,2245.23,"Potential Loyalists"
+22036818,"Yatan Yogi",Ahmednagar,443,2,2245.24,Hibernating
+25977417,"Lohit Sengupta",Pune,393,2,2247.56,Hibernating
+82374625,"Ronith Sami",Pune,354,2,2249.7,Hibernating
+77086539,"Gayathri Kumer",Sangli,102,3,2250.53,"Loyal Customers"
+56572297,"Rachita Wali",Raigad,217,3,2253.01,"Loyal Customers"
+55170753,"Praneel Nagy",Nagpur,67,2,2253.98,"Loyal Customers"
+36774480,"Ria Jha",Nanded,199,2,2254.35,"Loyal Customers"
+42262168,"Mason Iyengar",Kolhapur,112,3,2264.2,"Loyal Customers"
+48284116,"Bhanumati Pingle",Satara,407,2,2267.42,Hibernating
+93723634,"Aditya Swamy",Thane,114,3,2270.07,"Loyal Customers"
+66427343,"Forum Iyer",Pune,141,2,2270.13,"Loyal Customers"
+34237583,"Ishwar Chand","Mumbai Suburban",138,3,2279.25,"Loyal Customers"
+35434373,"Pushti Pandya",Ahmednagar,374,3,2282.17,"At Risk"
+82900175,"Avni Som",Ahmednagar,92,2,2282.6,"Loyal Customers"
+26521850,"Yatin Varma",Nanded,126,2,2283.26,"Loyal Customers"
+31681710,"Udant Prabhakar",Pune,218,4,2283.98,"Loyal Customers"
+2442235,"Pushti Bhattacharyya",Aurangabad,69,2,2285.66,"Loyal Customers"
+65618148,"Aadhya Palla",Pune,184,2,2287.41,"Loyal Customers"
+1108176,"Charita Chad",Pune,339,2,2287.92,Hibernating
+31389750,"Advika Bala",Amravati,422,2,2293.58,Hibernating
+80796977,"Nicholas Chandra",Nanded,124,2,2295.07,"Loyal Customers"
+33998721,"Aahana Naik",Pune,192,1,2297.28,Promising
+35278126,"Harinakshi Arya","Mumbai Suburban",527,2,2301.38,Hibernating
+37551429,"Diya Chand",Pune,213,2,2305.02,"Potential Loyalists"
+76970363,"Hardik Andra",Nashik,523,3,2306.95,"At Risk"
+7288562,"Triya Singhal","Mumbai Suburban",107,3,2309.29,"Loyal Customers"
+40841791,"Krishna Chahal",Nashik,192,2,2309.51,"Loyal Customers"
+5961261,"Vrishti Memon",Pune,263,4,2309.94,"At Risk"
+51119088,"Zehaan Srinivas","Mumbai Suburban",210,4,2313.49,"Loyal Customers"
+12500465,"Barkha Chakrabarti",Solapur,427,2,2314.12,Hibernating
+13796199,"Pallavi Mutti",Pune,333,3,2319.92,"At Risk"
+59840071,"Vihaan Chokshi",Jalgaon,316,2,2321.86,Hibernating
+40434527,"Liam Nigam","Mumbai Suburban",245,2,2321.92,Hibernating
+60620291,"Upkaar Suresh",Pune,162,2,2322.62,"Loyal Customers"
+22851478,"Vamakshi Bhardwaj",Jalgaon,361,2,2325.13,Hibernating
+51592174,"Jasmit Sura",Pune,368,3,2339.13,"At Risk"
+99490786,"Ayush Biswas",Solapur,471,2,2339.69,Hibernating
+62510499,"Pratyush Trivedi",Thane,356,2,2339.75,Hibernating
+5228136,"Oeshi Mallick","Mumbai Suburban",191,3,2340.32,"Loyal Customers"
+55056284,"Devika Lal",Aurangabad,293,2,2345.85,Hibernating
+96511007,"Hema Mannan",Kolhapur,124,3,2346.79,"Loyal Customers"
+32809328,"Oeshi Raghavan",Kolhapur,150,2,2352,"Loyal Customers"
+40085705,"Anirudh Deshpande",Solapur,343,2,2355.13,Hibernating
+85435560,"Viraj Nair",Thane,551,1,2357.01,Hibernating
+51547198,"Kashvi Date",Raigad,259,1,2357.01,Hibernating
+90647204,"Lipika Swaminathan",Aurangabad,121,1,2357.01,"Potential Loyalists"
+1601161,"Chanchal Thakur",Satara,128,5,2357.82,"Loyal Customers"
+19425804,"Xavier Sahni",Sangli,208,2,2358.12,"Potential Loyalists"
+33658749,"Anjali Varty",Nashik,319,2,2358.19,Hibernating
+99231937,"William Banerjee",Thane,140,3,2358.66,"Loyal Customers"
+84937877,"Yug Mahal",Thane,131,2,2358.82,"Loyal Customers"
+97557157,"Priya Karan",Pune,106,3,2360.22,"Loyal Customers"
+86499778,"Chakrika Sachar",Pune,350,1,2360.55,Hibernating
+28221067,"Ekansh Tandon",Thane,265,1,2360.55,Hibernating
+701493,"Ekaraj Saini",Jalgaon,197,3,2361.68,"Loyal Customers"
+6724509,"Guneet Brahmbhatt",Nagpur,76,3,2361.93,"Loyal Customers"
+1152215,"Yachana Pathak",Thane,542,1,2362.2,Hibernating
+48268435,"Triveni Padmanabhan",Thane,102,2,2362.39,"Loyal Customers"
+51945420,"Geetika Kalita",Thane,280,2,2365.49,Hibernating
+65570302,"Onveer Parsa","Mumbai Suburban",111,3,2366.62,"Loyal Customers"
+61851054,"Bhavya Tiwari",Raigad,364,2,2368.01,Hibernating
+81605722,"Bachittar Morar",Nanded,313,3,2369.41,"At Risk"
+45066676,"Lipika Murthy",Kolhapur,91,3,2370.13,"Loyal Customers"
+95371787,"Bhavya Bhattacharyya",Solapur,400,2,2372.23,Hibernating
+65406127,"Anita Ganguly",Solapur,229,3,2372.85,"At Risk"
+44409533,"Vihaan Sule",Thane,179,4,2375.16,"Loyal Customers"
+38478423,"Theodore Doctor","Mumbai Suburban",187,2,2377.41,"Loyal Customers"
+92642745,"Nicholas Puri",Raigad,62,3,2380.24,"Loyal Customers"
+72605638,"Zansi Nanda",Nagpur,105,3,2381.58,"Loyal Customers"
+13383642,"Xavier Kashyap",Thane,170,3,2382.54,"Loyal Customers"
+35459748,"Ekbal Dasgupta",Thane,74,3,2385.75,"Loyal Customers"
+36146306,"Aryan Ghose",Kolhapur,97,3,2388.54,"Loyal Customers"
+81382213,"Victor Khurana",Kolhapur,354,2,2391.85,Hibernating
+8025622,"Daksh Bali",Thane,163,3,2392.61,"Loyal Customers"
+34839913,"Gaurika Dayal",Pune,174,3,2394.24,"Loyal Customers"
+75510747,"Shaurya Luthra",Thane,198,3,2395.79,"Loyal Customers"
+61877649,"Yuvraj Roy",Nashik,164,3,2395.82,"Loyal Customers"
+80696046,"Avni Trivedi",Nagpur,135,3,2398.89,"Loyal Customers"
+42012717,"Edhitha Sahota",Kolhapur,175,4,2401.29,"Loyal Customers"
+53974737,"Kiaan Menon","Mumbai Suburban",151,2,2401.77,"Loyal Customers"
+97144544,"Indali Toor",Nagpur,245,1,2405.43,Hibernating
+31582950,"Bhavya Khalsa","Mumbai Suburban",170,3,2406.07,"Loyal Customers"
+81808190,"Qasim Sharma",Jalgaon,166,4,2407.68,"Loyal Customers"
+78267238,"Luke Bala",Sangli,306,2,2408.08,Hibernating
+92356639,"Girish Lall",Thane,145,4,2410.86,"Loyal Customers"
+17132416,"Diya Tak",Aurangabad,532,2,2414.6,Hibernating
+76987910,"Oeshi Kannan",Sangli,451,2,2414.9,Hibernating
+4394659,"Xalak Goel",Pune,241,2,2418.68,Hibernating
+29525287,"Theodore Dhar",Ahmednagar,72,3,2420.35,"Loyal Customers"
+3292927,"Nisha Iyer",Pune,78,3,2420.64,"Loyal Customers"
+33675108,"Yagnesh Patel","Mumbai Suburban",80,4,2421.18,"Loyal Customers"
+5716817,"Xalak Master",Nagpur,286,3,2432.06,"At Risk"
+79257353,"Tanvi Wagle",Pune,243,2,2434.26,Hibernating
+61121421,"Aditya Sami",Jalgaon,315,3,2434.29,"At Risk"
+66130660,"Lopa Bhasin",Satara,609,2,2435.13,Hibernating
+9097480,"Hamsini Verma",Satara,61,2,2438.44,"Loyal Customers"
+10605484,"Rachit Chakraborty",Ahmednagar,377,2,2440.01,Hibernating
+3638834,"Falan Nayak",Sangli,447,2,2445.3,Hibernating
+47043878,"Frado Batra",Kolhapur,245,2,2446.07,Hibernating
+34835738,"Vrinda Mutti",Nagpur,146,3,2447.9,"Loyal Customers"
+42102289,"Guneet Vaidya",Amravati,63,3,2448.62,"Loyal Customers"
+96109948,"Riya Wason",Aurangabad,120,3,2448.8,"Loyal Customers"
+49985597,"Neel Rastogi","Mumbai Suburban",108,2,2449.32,"Loyal Customers"
+40275138,"Eiravati Thaker",Nanded,79,3,2449.63,"Loyal Customers"
+67092149,"Daksh Atwal",Raigad,150,5,2451.3,"Loyal Customers"
+38496400,"Dhruv Bakshi",Raigad,68,2,2452.33,"Loyal Customers"
+45028365,"Qarin Dass",Nagpur,370,2,2453.1,Hibernating
+62526567,"Chaman Karan",Thane,96,3,2453.64,"Loyal Customers"
+59398136,"Neelima Lanka","Mumbai Suburban",80,4,2456.49,"Loyal Customers"
+1683786,"Urvashi Balan",Sangli,220,2,2457.17,"Potential Loyalists"
+87718744,"Max Pandit",Satara,121,3,2458.63,"Loyal Customers"
+70543108,"Baljiwan Sampath",Kolhapur,263,2,2458.66,Hibernating
+56548063,"Advay Baria",Nanded,127,3,2463.21,"Loyal Customers"
+47206881,"Barkha Contractor",Nagpur,397,3,2464.84,"At Risk"
+5140660,"Tripti Loke",Pune,420,1,2467.89,Hibernating
+71321741,"Adya Virk",Jalgaon,481,2,2468.74,Hibernating
+56195475,"Falguni Date",Pune,123,3,2471.9,"Loyal Customers"
+69339331,"Zehaan Kapur",Amravati,172,1,2476.38,"Potential Loyalists"
+28876580,"Udant Doshi",Pune,148,1,2476.38,"Potential Loyalists"
+71276926,"Urishilla Sawhney",Pune,589,1,2478.63,Hibernating
+41395224,"Thomas Sarkar","Mumbai Suburban",345,1,2478.63,Hibernating
+1705969,"Qasim Kalla",Pune,324,2,2481.09,Hibernating
+35156679,"Chakradev Verma",Pune,202,3,2481.41,"Loyal Customers"
+75828735,"Yahvi Hegde",Sangli,83,1,2483.31,"Potential Loyalists"
+2566268,"Arjun Ratta",Nanded,65,5,2492.01,"Loyal Customers"
+78158536,"Yatan Gola",Raigad,299,1,2494.29,Hibernating
+13415362,"Tristan Grover",Ahmednagar,590,1,2496.18,Hibernating
+32635818,"Panini Natt",Nagpur,100,2,2506.29,"Loyal Customers"
+8375298,"Yahvi Vora",Pune,477,2,2506.63,Hibernating
+28995786,"Vanya Swamy",Jalgaon,197,3,2508.87,"Loyal Customers"
+79991320,"Ojas Bawa",Nagpur,63,3,2509.45,"Loyal Customers"
+80833965,"Irya Brar",Nanded,280,2,2514.35,Hibernating
+48002829,"Daksh Mandal",Sangli,166,2,2515.15,"Loyal Customers"
+90150193,"Advik Rajan",Thane,95,4,2519.42,"Loyal Customers"
+51014003,"Matthew Swaminathan",Aurangabad,442,2,2519.78,Hibernating
+67383024,"Riya Kothari","Mumbai Suburban",203,2,2522.72,"Potential Loyalists"
+69415494,"Yashvi Iyer","Mumbai Suburban",292,2,2527.41,Hibernating
+15568831,"David Swamy",Nashik,494,2,2527.89,Hibernating
+12469338,"Lavanya Dani",Ahmednagar,280,2,2528.25,Hibernating
+60757351,"Naksh Sule",Sangli,291,3,2539.84,"At Risk"
+62807542,"Chatura Apte","Mumbai Suburban",618,2,2545.96,Hibernating
+27504517,"Rayaan Gupta","Mumbai Suburban",224,3,2552.67,"Loyal Customers"
+41874489,"Vrishti Baria",Pune,239,3,2553.36,"At Risk"
+46885873,"Wahab Luthra",Nashik,233,2,2555.41,Hibernating
+42781544,"Isaiah Sankar",Nanded,170,2,2555.94,"Loyal Customers"
+64748953,"Oscar Natt","Mumbai Suburban",505,1,2556.06,Hibernating
+39317905,"Gagan Garg",Nagpur,174,2,2562.91,"Loyal Customers"
+20940403,"Tanvi Kala",Pune,343,3,2565.53,"At Risk"
+46615831,"Wishi Chada",Jalgaon,324,3,2566.29,"At Risk"
+80269328,"Daksha Saxena",Thane,90,1,2570.67,"Potential Loyalists"
+64940409,"Yoshita Divan","Mumbai Suburban",219,3,2571.23,"Loyal Customers"
+24644542,"Harish Mahajan",Thane,151,3,2575.65,"Loyal Customers"
+74313592,"Vaishnavi Prasad",Jalgaon,142,3,2576.17,"Loyal Customers"
+24496983,"Vasana Sen",Pune,529,2,2576.43,Hibernating
+12455156,"Ijaya Agrawal","Mumbai Suburban",228,3,2583.68,"At Risk"
+79591237,"Osha Warrior",Kolhapur,226,3,2584.02,"Loyal Customers"
+86167288,"Rachana Rajagopal",Solapur,316,1,2586.84,Hibernating
+71235336,"Gabriel Sawhney",Thane,133,1,2589.54,"Potential Loyalists"
+18567760,"Ethan Natarajan",Nagpur,131,3,2590.72,"Loyal Customers"
+9573071,"Ranveer Mahal",Satara,168,4,2593.36,"Loyal Customers"
+58513300,"Hemal Mammen",Nashik,163,2,2596.15,"Loyal Customers"
+53025962,"Sai Mandal","Mumbai Suburban",67,2,2596.79,"Loyal Customers"
+42366724,"Quincy Kari",Pune,85,4,2606.83,"Loyal Customers"
+62416456,"Diya Chakrabarti",Raigad,70,3,2607.03,"Loyal Customers"
+28289030,"Sarthak Parmar",Sangli,442,1,2607.66,Hibernating
+90665975,"Hamsini Dhingra",Nashik,141,5,2628.03,"Loyal Customers"
+46515922,"Harish Setty",Nanded,68,1,2633.67,"Potential Loyalists"
+4940671,"Sarthak Doshi",Solapur,410,1,2633.94,Hibernating
+40667183,"Yatin Setty",Pune,105,1,2633.94,"Potential Loyalists"
+28205701,"Vedika Dâ€™Alia",Solapur,156,2,2638.74,"Loyal Customers"
+93458307,"Jalsa Choudhury",Nashik,154,1,2644.26,"Potential Loyalists"
+69761993,"Udant Kade",Nagpur,359,3,2644.69,"At Risk"
+40192266,"Vasana Dhar",Sangli,313,3,2647.52,"At Risk"
+49795571,"Rajata Agrawal",Sangli,60,3,2652.33,"Loyal Customers"
+42615134,"Champak Patil",Jalgaon,443,1,2662.44,Hibernating
+8628482,"Krishna Mani",Pune,93,2,2662.44,"Loyal Customers"
+84641682,"Anthony Natt",Satara,107,2,2662.78,"Loyal Customers"
+93826036,"Reyansh Sarma",Pune,606,1,2664.48,Hibernating
+86479284,"Harini Kadakia",Thane,374,2,2665.28,Hibernating
+44149982,"Tara Uppal",Thane,173,4,2666.09,"Loyal Customers"
+21425168,"Gavin Panchal",Nagpur,487,3,2670.93,"At Risk"
+27049432,"Mitali Shankar",Pune,383,2,2674.5,Hibernating
+77559557,"Akshay Varty",Aurangabad,573,2,2674.83,Hibernating
+48511124,"Girish Shankar",Aurangabad,261,2,2680.58,Hibernating
+17159117,"Tripti Bassi","Mumbai Suburban",413,2,2687.85,Hibernating
+10683250,"Manthan Sundaram",Kolhapur,320,2,2690.99,Hibernating
+3844290,"Yashawini Thaman",Kolhapur,91,2,2692.27,"Loyal Customers"
+52913011,"Chaitaly Parekh",Thane,129,2,2694.35,"Loyal Customers"
+83867512,"Aarush Samra",Kolhapur,76,2,2707.11,"Loyal Customers"
+49050014,"Chanakya Mukhopadhyay",Aurangabad,277,2,2707.38,Hibernating
+88520326,"Chasmum Dhaliwal","Mumbai Suburban",172,3,2707.76,"Loyal Customers"
+14367270,"Ganga Mody",Sangli,89,2,2711.95,"Loyal Customers"
+21948041,"Oni Amble","Mumbai Suburban",167,3,2712.16,"Loyal Customers"
+68985290,"Jack Memon",Nashik,286,2,2712.78,Hibernating
+23982977,"Charita Rama",Nanded,196,2,2717,"Loyal Customers"
+6344345,"Shaurya Chhabra",Jalgaon,125,3,2717.31,"Loyal Customers"
+90856813,"Neha Ramaswamy",Pune,392,2,2717.4,Hibernating
+46876240,"Vihaan Doctor",Nashik,129,3,2717.8,"Loyal Customers"
+70976153,"Devansh Nanda",Nagpur,206,3,2718.82,"Loyal Customers"
+10088428,"Tara Raghavan",Solapur,91,1,2719.62,"Potential Loyalists"
+14991661,"Logan Nigam",Nanded,166,2,2720.32,"Loyal Customers"
+54580166,"Jason Pradhan","Mumbai Suburban",194,3,2720.45,"Loyal Customers"
+30042971,"Garima Morar",Nagpur,92,2,2721.12,"Loyal Customers"
+48778633,"Sarthak Chaudhari",Thane,451,3,2721.23,"At Risk"
+20209237,"Anthony Ratti",Nagpur,404,2,2723.08,Hibernating
+76971644,"Banjeet Pal",Solapur,128,3,2724.26,"Loyal Customers"
+57566548,"Oliver Tella","Mumbai Suburban",76,3,2727.2,"Loyal Customers"
+1816969,"Tejas Pillai",Jalgaon,149,2,2727.45,"Loyal Customers"
+34588087,"Tanmayi Vyas",Solapur,433,2,2730.48,Hibernating
+87107263,"Lakshmi Arora",Nanded,214,2,2730.86,"Potential Loyalists"
+20517871,"Lavanya Natt",Jalgaon,633,1,2731.32,Hibernating
+17392512,"Lavanya Bumb","Mumbai Suburban",93,1,2731.32,"Potential Loyalists"
+90882023,"Benjamin Misra","Mumbai Suburban",524,1,2736.87,Hibernating
+55733729,"Aarini Singhal",Thane,179,1,2736.87,"Potential Loyalists"
+78732957,"Madhav Anne",Nashik,106,2,2737.44,"Loyal Customers"
+27304827,"Arjun Bhardwaj",Pune,199,3,2739.86,"Loyal Customers"
+83034412,"Unnati Deol",Nagpur,204,1,2744.64,Promising
+24517523,"Mohini Pillai",Nagpur,186,1,2746.35,Promising
+10508763,"Anamika Issac",Aurangabad,267,2,2748.24,Hibernating
+2584499,"Shivansh Tata",Solapur,150,3,2754.45,"Loyal Customers"
+18394558,"Dipta Sarraf",Aurangabad,153,2,2757.94,"Loyal Customers"
+2233446,"Wakeeta Pillay",Thane,314,2,2762.59,Hibernating
+14705462,"Nakul Pal",Nashik,62,2,2762.86,"Loyal Customers"
+5418547,"Qushi Devi",Satara,123,2,2765.1,"Loyal Customers"
+91072336,"Tristan Parmer",Pune,223,1,2767.92,Promising
+8955057,"Zashil Goyal",Pune,178,3,2770.09,"Loyal Customers"
+24323106,"Faras Edwin",Raigad,263,2,2770.42,Hibernating
+57217288,"Dalaja Bassi",Pune,154,1,2771.52,"Potential Loyalists"
+31537100,"Rajata Sampath",Solapur,222,2,2771.78,"Potential Loyalists"
+9314637,"Aarav Sandal","Mumbai Suburban",376,2,2772.46,Hibernating
+27698051,"Mitesh Savant",Pune,73,4,2772.78,"Loyal Customers"
+25526479,"Mason Doctor",Satara,631,1,2776.95,Hibernating
+5135207,"Xalak Mittal",Aurangabad,499,1,2776.95,Hibernating
+89874335,"Mitali Sheth","Mumbai Suburban",473,1,2776.95,Hibernating
+23567263,"Yatan Sem",Pune,149,1,2776.95,"Potential Loyalists"
+60399360,"Gavin Solanki",Satara,106,2,2781.34,"Loyal Customers"
+69276352,"Jason Goel",Nagpur,352,2,2783.92,Hibernating
+23794330,"Nisha Amble",Pune,204,3,2789.22,"Loyal Customers"
+19259955,"Rehaan Borde","Mumbai Suburban",347,4,2790.94,"At Risk"
+25722990,"Nidra Radhakrishnan",Kolhapur,72,4,2791.37,"Loyal Customers"
+27513158,"Dev Taneja",Nashik,365,3,2792.26,"At Risk"
+78806824,"Yashawini Vasa",Nagpur,465,3,2792.47,"At Risk"
+27304727,"Farhan Patel",Ahmednagar,421,1,2794.83,Hibernating
+48716374,"Chaman Merchant","Mumbai Suburban",379,2,2795.54,Hibernating
+19216141,"Teerth Manda",Nashik,146,4,2796.19,"Loyal Customers"
+54216497,"Mohini Pandya",Amravati,475,1,2804.25,Hibernating
+11047835,"Nathaniel Reddy",Solapur,124,4,2805.85,"Loyal Customers"
+18256339,"Dalbir Dora",Raigad,128,3,2807.34,"Loyal Customers"
+60656482,"Rajata Purohit",Thane,380,3,2809.51,"At Risk"
+81932548,"Baghyawati Gill",Nanded,88,2,2811.72,"Loyal Customers"
+43377076,"Imaran Krishnan",Kolhapur,163,2,2815.48,"Loyal Customers"
+29324437,"Radhika Bains",Thane,313,4,2818.02,"At Risk"
+52862822,"Aarini Khosla",Solapur,325,1,2818.65,Hibernating
+34281470,"Yash Johal",Nagpur,199,3,2818.78,"Loyal Customers"
+91562028,"Ayaan Kashyap",Satara,121,4,2819.04,"Loyal Customers"
+86715467,"Chanakya Bansal",Solapur,209,2,2821.4,"Potential Loyalists"
+49915498,"Harini Mangal",Nagpur,348,1,2823.57,Hibernating
+59485034,"Dominic Sidhu",Amravati,93,2,2824.19,"Loyal Customers"
+95309983,"Vansha Atwal",Pune,239,2,2827.05,Hibernating
+17681645,"Maanav Bhat",Jalgaon,227,1,2827.11,Promising
+4458329,"Nimrat Sandal",Amravati,149,1,2827.11,"Potential Loyalists"
+43052303,"Girik Mutti",Pune,78,4,2828.65,"Loyal Customers"
+60700850,"Ishwar Dubey",Kolhapur,384,2,2833.22,Hibernating
+66932104,"Chakradhar Dhawan",Amravati,244,4,2837.67,"At Risk"
+60732869,"Joshua Nath",Nanded,351,3,2837.97,"At Risk"
+949062,"Jackson Karpe",Aurangabad,637,1,2840.58,Hibernating
+81655250,"Kashvi Rege",Sangli,499,1,2843.85,Hibernating
+90038364,"Upadhriti Chand",Nanded,452,2,2843.9,Hibernating
+32293017,"Samarth Kapoor",Raigad,159,5,2855.2,"Loyal Customers"
+22047134,"Ubika Shukla",Raigad,111,3,2856.05,"Loyal Customers"
+81183415,"Rachita Char",Thane,234,2,2857.14,Hibernating
+79478655,"Zilmil Rege",Pune,156,4,2859.46,"Loyal Customers"
+66135710,"Zayan Thakkar",Aurangabad,136,3,2868.64,"Loyal Customers"
+92455970,"Bhavna Chada",Thane,457,2,2875.23,Hibernating
+79298972,"Zaid Kari",Ahmednagar,297,2,2876.5,Hibernating
+41439103,"Ati Wali",Amravati,324,1,2877.03,Hibernating
+98307019,"Omya Magar","Mumbai Suburban",190,3,2877.63,"Loyal Customers"
+93563435,"Siya Sandhu",Amravati,114,6,2878.05,"Loyal Customers"
+15529446,"Pallavi Goda",Thane,522,2,2879.88,Hibernating
+32003512,"Advaith Sarkar",Pune,150,2,2883.21,"Loyal Customers"
+37702698,"Joshua Bajaj","Mumbai Suburban",229,2,2887.69,Hibernating
+40563029,"Chandani Rege",Pune,617,2,2888.9,Hibernating
+84275450,"Frederick Sem",Kolhapur,344,3,2895.03,"At Risk"
+52032226,"Jagvi Choudhury",Pune,243,2,2896.67,Hibernating
+44723662,"Veer Dixit",Raigad,498,2,2898.07,Hibernating
+52085702,"Irya Soni",Nashik,69,4,2899.45,"Loyal Customers"
+7591711,"Triya Kakar",Pune,377,4,2901.36,"At Risk"
+55042740,"Samuel Lanka",Thane,276,3,2903.5,"At Risk"
+75860724,"Pranav Venkataraman",Pune,138,2,2905.78,"Loyal Customers"
+91602727,"Rayaan Palla",Nanded,641,1,2906.82,Hibernating
+60904312,"Jagdish Badami",Nanded,174,3,2911.86,"Loyal Customers"
+11493380,"Jhalak Peri",Nagpur,71,4,2912.86,"Loyal Customers"
+5226128,"Wridesh Mander",Ahmednagar,306,2,2916.74,Hibernating
+49617892,"Dayamai Parmer",Nanded,75,3,2926.65,"Loyal Customers"
+44477365,"Nihal Buch",Thane,243,2,2928.99,Hibernating
+71615827,"Yash Contractor",Satara,348,2,2929.22,Hibernating
+25595836,"Sathvik Prabhakar",Sangli,113,2,2929.24,"Loyal Customers"
+64489709,"Ekavir Kade",Aurangabad,498,1,2929.65,Hibernating
+57537308,"Ayush Buch",Satara,173,3,2930.35,"Loyal Customers"
+6637282,"Damini Lad",Jalgaon,223,4,2932.45,"Loyal Customers"
+21658322,"Balhaar Balasubramanian",Sangli,326,5,2932.52,"At Risk"
+70220141,"Reyansh Dhaliwal",Thane,412,3,2934.89,"At Risk"
+99627097,"Amara Narayanan",Nagpur,503,2,2937.69,Hibernating
+55404382,"Isaiah Issac",Nagpur,61,2,2938.24,"Loyal Customers"
+65963876,"Vamakshi Talwar",Pune,258,2,2938.67,Hibernating
+85907588,"Avni Rai",Sangli,198,3,2939.12,"Loyal Customers"
+97411107,"Udarsh Sandhu",Thane,117,3,2941.07,"Loyal Customers"
+71643758,"Lucky Kapoor",Satara,233,2,2948.52,Hibernating
+66485571,"Anthony Pall",Satara,121,3,2950.8,"Loyal Customers"
+66761643,"Samuel Mukherjee",Amravati,104,2,2951.29,"Loyal Customers"
+9401406,"Lucky Babu",Pune,113,3,2956.32,"Loyal Customers"
+68941950,"Ayushman Raghavan",Thane,78,5,2957.19,"Loyal Customers"
+66269844,"Harshil Edwin","Mumbai Suburban",345,2,2958.43,Hibernating
+22483684,"Gautami Dar",Jalgaon,71,3,2959.74,"Loyal Customers"
+29095552,"Gunbir Vala",Thane,177,4,2962.39,"Loyal Customers"
+6959437,"Rushil Prakash",Solapur,88,3,2967.87,"Loyal Customers"
+12402437,"Kamala Rama","Mumbai Suburban",293,2,2975.66,Hibernating
+81822494,"Dominic Verma",Solapur,297,3,2976.35,"At Risk"
+33706378,"Michael Dugar",Raigad,246,2,2976.65,Hibernating
+25641500,"Harshil Vaidya",Pune,173,3,2977.48,"Loyal Customers"
+75081265,"Gaurav Luthra",Amravati,392,2,2983.55,Hibernating
+6856445,"Meghana Mangal",Thane,520,2,2987.01,Hibernating
+67829645,"Akshay Vohra","Mumbai Suburban",184,2,2987.39,"Loyal Customers"
+29451600,"Max Shankar",Nagpur,77,4,2992,"Loyal Customers"
+59009727,"Charles Kulkarni",Thane,234,2,3004.26,Hibernating
+4356173,"Jalsa Khatri",Ahmednagar,312,3,3004.58,"At Risk"
+51994597,"Xavier Divan",Nashik,60,2,3007.42,"Loyal Customers"
+85869195,"Kashish Nigam",Satara,305,2,3011.29,Hibernating
+80315623,"Varenya Banik",Nanded,425,2,3014.01,Hibernating
+81091233,"Divya Dada",Satara,218,2,3015.4,"Potential Loyalists"
+87251489,"Reyansh Johal",Nanded,282,3,3016.81,"At Risk"
+93341057,"Ayaan Tiwari",Pune,144,2,3018.2,"Loyal Customers"
+38133873,"Rehaan Borde",Jalgaon,180,2,3018.28,"Loyal Customers"
+94730288,"Idika Bath",Kolhapur,350,3,3018.95,"At Risk"
+57526322,"Henry Dar",Thane,80,4,3019.06,"Loyal Customers"
+30643619,"Ethan Nagi",Nagpur,131,3,3019.13,"Loyal Customers"
+88923048,"Nandini Narula","Mumbai Suburban",64,3,3021.83,"Loyal Customers"
+83304462,"Diya Loyal",Raigad,72,2,3022.19,"Loyal Customers"
+5754255,"Radha Rana",Pune,191,3,3022.7,"Loyal Customers"
+3999964,"Ansh Minhas",Nashik,174,2,3024.24,"Loyal Customers"
+48730063,"Jatin Dua",Nagpur,388,2,3030.26,Hibernating
+10855630,"Anya Rajagopal",Raigad,199,2,3030.47,"Loyal Customers"
+57331847,"Jack Kamdar",Thane,235,2,3032.78,Hibernating
+41811800,"Sneha Bahl",Amravati,225,2,3033.5,"Potential Loyalists"
+24621386,"Maanav Raghavan",Pune,186,4,3036.06,"Loyal Customers"
+18935489,"Krishna Dugal",Satara,384,3,3037.88,"At Risk"
+47215976,"Jasmit Ganesh",Pune,163,3,3038.71,"Loyal Customers"
+30373140,"Sai Dhingra",Jalgaon,377,3,3040.07,"At Risk"
+98218863,"Panini Dua",Thane,299,2,3042.34,Hibernating
+1989720,"Anusha Bahri",Thane,150,2,3042.82,"Loyal Customers"
+16256136,"Panini Mangal",Jalgaon,289,2,3044.01,Hibernating
+57081917,"Nidra Choudhary",Jalgaon,61,5,3044.95,"Loyal Customers"
+84953008,"Sai Pal",Nagpur,112,5,3046.1,"Loyal Customers"
+46875863,"Charita Anne",Amravati,89,4,3050.21,"Loyal Customers"
+46717997,"Wishi Srivastava",Pune,86,3,3052.58,"Loyal Customers"
+15661901,"Warda Wagle",Amravati,72,2,3058.38,"Loyal Customers"
+74212242,"Netra Kaul",Ahmednagar,63,3,3062.11,"Loyal Customers"
+94137242,"Rohan Mallick",Amravati,645,2,3062.74,Hibernating
+69416782,"Gagan Goel",Satara,92,2,3065.1,"Loyal Customers"
+97185284,"Jeevika Nayar",Sangli,119,2,3069.52,"Loyal Customers"
+66359719,"Diya Murty",Ahmednagar,298,2,3069.68,Hibernating
+90586029,"Aarini Ray",Nashik,220,2,3070.02,"Potential Loyalists"
+64795608,"Ishita Mital",Amravati,59,3,3070.88,"Loyal Customers"
+15631726,"Ucchal Murthy",Kolhapur,106,3,3071.09,"Loyal Customers"
+14974554,"Kevin Magar",Jalgaon,475,2,3072.15,Hibernating
+75928073,"Harsh Aggarwal",Pune,127,3,3087.47,"Loyal Customers"
+10019218,"Elijah Brar",Sangli,223,4,3090.02,"Loyal Customers"
+16424635,"Fitan Kade",Raigad,268,3,3090.73,"At Risk"
+49147776,"Meghana Khanna",Pune,131,3,3090.94,"Loyal Customers"
+34156884,"Rachita Lal",Satara,484,2,3092.97,Hibernating
+98858383,"Janani Gill",Aurangabad,74,3,3093.26,"Loyal Customers"
+83304571,"Abha Dugar",Nashik,160,4,3094.31,"Loyal Customers"
+59353207,"Aayush Oza",Sangli,148,2,3094.95,"Loyal Customers"
+13071673,"Ijaya Bir",Aurangabad,182,2,3096.49,"Loyal Customers"
+79592021,"Jack Basu",Nagpur,63,4,3108.55,"Loyal Customers"
+32019725,"Tarak Rout",Ahmednagar,124,3,3110.45,"Loyal Customers"
+96903782,"Tanish Andra",Pune,152,4,3115.64,"Loyal Customers"
+34567918,"Meghana Ranganathan",Nagpur,59,3,3117.2,"Loyal Customers"
+44828791,"Zansi Panchal",Jalgaon,146,4,3118.06,"Loyal Customers"
+8228843,"Vritti Halder",Nashik,336,3,3121.09,"At Risk"
+61020,"Onkar Suresh",Nagpur,123,3,3124.91,"Loyal Customers"
+73869823,"Nathan Ratti",Jalgaon,265,3,3125.02,"At Risk"
+70867736,"Madhavi Nagarajan",Kolhapur,215,3,3125.22,"Loyal Customers"
+86704661,"Kamala Chokshi",Ahmednagar,85,2,3127.01,"Loyal Customers"
+84361534,"Ansh Agrawal",Pune,352,2,3127.49,Hibernating
+1562083,"Madhavi Mishra",Amravati,111,2,3141.56,"Loyal Customers"
+59815512,"Teerth Seshadri",Solapur,243,2,3147.93,Hibernating
+54222320,"Edhitha Kakar",Thane,559,2,3148.26,Hibernating
+40643232,"Falguni Chand",Sangli,218,2,3150.29,"Potential Loyalists"
+39093069,"Mahika Issac",Pune,153,3,3155.65,"Loyal Customers"
+60385293,"Edhitha Pandey",Raigad,336,3,3165.57,"At Risk"
+54145987,"Rushil Yadav",Satara,80,3,3174.38,"Loyal Customers"
+57674875,"Kiaan Shukla",Aurangabad,348,2,3183.41,Hibernating
+82529927,"Yoshita Jain",Jalgaon,246,3,3200.76,"At Risk"
+9981089,"Ikbal Hari","Mumbai Suburban",366,2,3201.25,Hibernating
+73393269,"William Varughese",Pune,96,4,3210.89,"Loyal Customers"
+59110513,"Chaaya Mody",Thane,77,4,3215.74,"Loyal Customers"
+40593638,"Wridesh Ratti",Sangli,256,2,3221.35,Hibernating
+68063317,"Reva Rajagopal",Ahmednagar,449,2,3221.7,Hibernating
+39153585,"Rishi Sur","Mumbai Suburban",157,3,3222.99,"Loyal Customers"
+66886852,"Ubika Chand",Sangli,101,2,3223.64,"Loyal Customers"
+45166203,"Rushil Dass",Sangli,243,4,3229.32,"At Risk"
+12338529,"Rishi Nayak","Mumbai Suburban",67,3,3229.98,Champions
+21201299,"Ladli Hegde",Thane,231,4,3238.76,"At Risk"
+80875034,"Vasatika Palla",Thane,141,3,3243.82,"Loyal Customers"
+20634789,"Aarnav Som",Aurangabad,312,3,3244.68,"At Risk"
+32527479,"Nidhi Varkey",Amravati,142,4,3245.76,"Loyal Customers"
+89619421,"Urvi Maharaj",Pune,68,3,3253.76,Champions
+55425478,"Karan Ramachandran",Amravati,101,3,3259.81,Champions
+17749347,"Akshay Bhasin",Nagpur,74,2,3260.06,"Loyal Customers"
+22081691,"Yagnesh Bora",Thane,212,3,3263.34,"Loyal Customers"
+26935187,"Tanveer Yogi",Jalgaon,527,2,3263.45,Hibernating
+63793401,"Frado Ramakrishnan",Pune,59,3,3265.23,Champions
+23984022,"Liam Gupta",Aurangabad,104,2,3266.64,"Loyal Customers"
+60834500,"Rishi Jain",Solapur,351,2,3267.1,Hibernating
+62917794,"Chaman Setty",Satara,402,2,3269.56,Hibernating
+14428954,"Viraj Tank",Pune,351,3,3269.96,"At Risk"
+69364309,"Bhavini Chokshi",Thane,363,2,3278.78,Hibernating
+41008070,"Libni Dua",Pune,143,3,3283.08,"Loyal Customers"
+46185579,"Vidhi Pillai",Pune,80,4,3284.19,Champions
+49433260,"Abhiram Wason",Nagpur,168,5,3290.88,"Loyal Customers"
+21481338,"Rajata Upadhyay",Sangli,80,2,3294.48,"Loyal Customers"
+88203688,"Chavvi Karan",Amravati,194,3,3296.38,"Loyal Customers"
+11636968,"Frado Ravel",Thane,107,2,3297.01,"Loyal Customers"
+62243869,"Vrishti Thakkar",Satara,255,4,3302.06,"At Risk"
+32929817,"Vedika Devi","Mumbai Suburban",128,2,3303.48,"Loyal Customers"
+6150721,"Vaishnavi Master",Raigad,110,5,3307.33,Champions
+66768157,"Om Khosla",Nanded,108,3,3311.24,Champions
+67711384,"Widisha Varkey","Mumbai Suburban",127,2,3314.19,"Loyal Customers"
+24821281,"Onveer Kanda",Thane,194,4,3315.99,"Loyal Customers"
+41155125,"Yahvi Doshi",Jalgaon,197,4,3318.7,"Loyal Customers"
+93122847,"Nachiket Sangha",Nanded,93,3,3326.69,Champions
+33741801,"Girindra Nadig",Pune,77,3,3327.34,Champions
+67465084,"Rachita Gill",Pune,344,2,3329.7,Hibernating
+50080663,"Adweta Bumb",Ahmednagar,127,3,3330.03,Champions
+50572914,"Ishani Mukherjee",Solapur,619,2,3339.22,Hibernating
+46629917,"Vasudha Dey",Pune,278,3,3341.83,"At Risk"
+44030130,"Laksh Dalal",Amravati,71,3,3342.12,Champions
+12799092,"William Sarkar",Jalgaon,97,3,3355.14,Champions
+24337950,"Ishwar Chakraborty",Nanded,199,3,3359.69,"Loyal Customers"
+22133362,"Samesh Dixit",Thane,143,2,3364.11,"Loyal Customers"
+16379942,"Harshil Kuruvilla",Solapur,254,4,3365.58,"At Risk"
+3421258,"Ishita Chaudhuri",Jalgaon,317,2,3367.35,Hibernating
+36998375,"Yatin Mammen",Ahmednagar,204,2,3374.21,"Potential Loyalists"
+91566278,"Keya Chadha",Jalgaon,340,3,3380.42,"At Risk"
+75082508,"Omaja Bajwa",Nagpur,248,2,3384.26,Hibernating
+33034249,"Lavanya Hari",Raigad,461,2,3385.84,Hibernating
+2058037,"Yutika Badal",Thane,62,4,3387.98,Champions
+97466783,"Harita Mangat",Amravati,272,3,3388.57,"At Risk"
+88223261,"Yoshita Suri",Nashik,178,2,3390.27,"Loyal Customers"
+92509376,"Sudiksha Dutta",Satara,78,3,3396.11,Champions
+70372270,"Yadavi Garg",Satara,191,3,3398.45,"Loyal Customers"
+4988545,"Prisha Jha",Nanded,301,2,3399.38,Hibernating
+88045094,"Yuvraj Memon","Mumbai Suburban",234,4,3400.42,"At Risk"
+62971413,"Baljiwan Agrawal",Pune,205,2,3401.07,"Potential Loyalists"
+68159723,"Yashvi Pathak",Sangli,81,4,3402.06,Champions
+78748184,"Odika Jain",Solapur,268,2,3402.24,Hibernating
+82594354,"Harinakshi Sule",Sangli,148,4,3404.28,"Loyal Customers"
+93198324,"Bhavya Dutta",Thane,278,3,3404.67,"At Risk"
+93699264,"Bakhshi Ghose",Sangli,227,3,3405.08,"Loyal Customers"
+84862161,"Advaith Baria",Pune,231,2,3410.56,Hibernating
+77035814,"Ishaan Mohanty","Mumbai Suburban",187,4,3411.2,"Loyal Customers"
+40387944,"Chavvi Gill",Pune,308,2,3412.76,Hibernating
+19741509,"Michael Vohra",Nagpur,147,4,3426.57,"Loyal Customers"
+19182548,"Laban Kulkarni",Thane,248,3,3429.38,"At Risk"
+69516494,"Veda Chad",Nanded,221,3,3431.85,"Loyal Customers"
+83701325,"Chasmum Rau",Amravati,87,4,3432.67,Champions
+53354003,"Yatin Borra",Nagpur,209,2,3433.14,"Potential Loyalists"
+15066187,"Vedant Keer","Mumbai Suburban",124,3,3436.74,Champions
+63368244,"Jeevika Tara",Aurangabad,94,4,3437.94,Champions
+87823209,"Hemang Suri",Thane,212,2,3442.63,"Potential Loyalists"
+97678578,"Jagat Hayre",Raigad,359,4,3444.05,"At Risk"
+69240186,"Triya Memon",Nagpur,237,3,3444.88,"At Risk"
+44562310,"Harsh Om",Solapur,451,3,3445.87,"At Risk"
+59436131,"Vritti Kota","Mumbai Suburban",356,4,3446.56,"At Risk"
+59141605,"Saksham Kala",Satara,106,3,3449.29,Champions
+9107360,"Anvi Iyer",Nagpur,175,3,3449.46,"Loyal Customers"
+50632192,"Omkaar Mander",Ahmednagar,287,3,3463.98,"At Risk"
+73660582,"Timothy Bhalla",Thane,80,3,3468.91,Champions
+15487049,"Aadhya Cherian",Pune,175,2,3470.99,"Loyal Customers"
+41647393,"Simon Padmanabhan","Mumbai Suburban",136,3,3472.78,"Loyal Customers"
+49806393,"Aarush Natt",Pune,304,4,3476.93,"At Risk"
+64562786,"Neel Sankar",Satara,76,4,3484.13,Champions
+83577942,"Oviya Rau","Mumbai Suburban",285,4,3486.44,"At Risk"
+23081177,"Harinakshi Batta",Pune,263,2,3490.65,Hibernating
+78614729,"Finn Goswami",Nagpur,408,2,3501.57,Hibernating
+38728779,"Reva Sem",Pune,308,2,3504.23,Hibernating
+48358028,"Xavier Kibe",Satara,139,3,3512.63,"Loyal Customers"
+46848302,"Praneel Ramesh","Mumbai Suburban",595,2,3513.39,Hibernating
+50953418,"Samaksh Kannan",Nagpur,480,2,3516.45,Hibernating
+17597449,"Umang Dhingra",Nashik,181,5,3516.45,"Loyal Customers"
+18259715,"Finn Chacko",Nagpur,126,4,3521.5,Champions
+99160348,"Jeremiah Sarin",Satara,127,2,3521.68,"Loyal Customers"
+47274329,"Hemal Murthy",Ahmednagar,354,4,3522.7,"At Risk"
+22915611,"Rishi Minhas",Nashik,584,3,3523.43,"At Risk"
+82286725,"Unnati Mishra",Nagpur,230,4,3542.34,"At Risk"
+67952740,"Sathvik Majumdar",Nagpur,97,4,3542.99,Champions
+92027021,"Chatura Natt",Nagpur,145,3,3549.51,"Loyal Customers"
+93507573,"Raksha Prashad",Nagpur,280,4,3550.21,"At Risk"
+78157360,"Xavier Toor","Mumbai Suburban",315,3,3550.52,"At Risk"
+32054313,"Jai Char",Jalgaon,77,4,3551.33,Champions
+79916464,"Aishani Sunder",Pune,215,4,3557.43,"Loyal Customers"
+46313756,"Widisha Desai",Pune,251,3,3564.39,"At Risk"
+2457734,"Onkar Garg",Jalgaon,63,4,3567.4,Champions
+15144290,"Omkaar Swamy",Raigad,123,3,3567.69,Champions
+86444757,"Zaitra Walia",Jalgaon,172,3,3568.32,"Loyal Customers"
+18113428,"Dominic Goda",Pune,386,4,3572.7,"At Risk"
+91868185,"Raghav Sathe","Mumbai Suburban",238,2,3577.02,Hibernating
+81584486,"Orinder Kurian","Mumbai Suburban",428,2,3579.14,Hibernating
+25587553,"Nakul Venkatesh",Satara,316,3,3583.27,"At Risk"
+74230420,"Ati Choudhry",Pune,131,3,3584.29,Champions
+58115779,"Bhavna Ramaswamy",Sangli,344,2,3585.93,Hibernating
+26040510,"Jasmit Barad",Satara,403,3,3599.39,"At Risk"
+67215939,"Dominic Viswanathan","Mumbai Suburban",155,4,3601.33,"Loyal Customers"
+79206969,"Aadi Bains",Nagpur,169,5,3601.61,"Loyal Customers"
+92409489,"Deepa Devi",Thane,334,3,3615.52,"At Risk"
+51503088,"Arin More",Solapur,390,3,3616.13,"At Risk"
+80286283,"Girindra Kalla",Raigad,68,2,3616.41,"Loyal Customers"
+95372766,"Hitesh Morar",Thane,406,3,3616.74,"At Risk"
+71902700,"Qarin Nazareth",Ahmednagar,109,4,3621.07,Champions
+34755436,"Jatin Ramachandran",Solapur,219,3,3626.28,"Loyal Customers"
+92245432,"Ayushman Goel",Thane,130,4,3627.03,Champions
+10524732,"Bhavna Ramesh",Jalgaon,525,3,3629.21,"At Risk"
+59329145,"William Guha",Nagpur,174,4,3630.81,"Loyal Customers"
+75244116,"Jai Suri",Amravati,274,5,3634.2,"At Risk"
+46836361,"Champak Nazareth",Nagpur,87,2,3640.37,"Loyal Customers"
+13492411,"Ekaraj Mahal",Nashik,253,2,3640.96,Hibernating
+83262890,"Aryan Date",Solapur,238,2,3645.1,Hibernating
+20310720,"Samaksh Chaudhuri",Pune,206,2,3652.32,"Potential Loyalists"
+47577193,"Chaaya Wable",Nanded,126,3,3652.6,Champions
+24104630,"Jonathan Deo",Kolhapur,136,2,3661.78,"Loyal Customers"
+80935110,"Oscar Bir",Raigad,284,3,3662.85,"At Risk"
+53292177,"Tanmayi Vyas",Kolhapur,381,3,3673.45,"At Risk"
+69340015,"Aryan Ravel",Jalgaon,94,2,3675.68,"Loyal Customers"
+41164215,"Lucky Savant",Jalgaon,198,4,3677.57,"Loyal Customers"
+77673290,"Aditya Ram",Satara,274,2,3683.8,Hibernating
+41194825,"Mekhala Shah",Nagpur,479,3,3684.36,"At Risk"
+82585664,"Turvi Parmar",Nagpur,299,3,3690.53,"At Risk"
+60049160,"Abdul Nayak",Raigad,119,2,3691.97,"Loyal Customers"
+99893898,"Vedant Master",Raigad,123,4,3696.69,Champions
+92306841,"Dakshesh Kalita",Pune,187,4,3697.96,"Loyal Customers"
+97475543,"Niharika Nagi",Pune,173,4,3699.98,"Loyal Customers"
+63262519,"Benjamin Balakrishnan",Nanded,296,4,3710.62,"At Risk"
+13585482,"Meera Dara",Pune,95,3,3711.16,Champions
+40727086,"Osha Brahmbhatt",Pune,144,4,3717.92,"Loyal Customers"
+15534747,"Oviya Luthra",Nagpur,474,2,3720.56,Hibernating
+64497538,"Libni Chadha",Raigad,238,4,3721.63,"At Risk"
+66742602,"Yatan Uppal",Sangli,218,4,3725.58,"Loyal Customers"
+82854537,"Yauvani Korpal",Nagpur,107,3,3726.69,Champions
+22077605,"Megha Sachar","Mumbai Suburban",300,2,3732.18,Hibernating
+89704218,"Harini Ramakrishnan",Satara,67,2,3734.59,"Loyal Customers"
+40392019,"Yashvi Sur",Kolhapur,331,4,3734.64,"At Risk"
+52613657,"Kala Ravi",Pune,121,2,3735.45,"Loyal Customers"
+50760752,"Yug Varughese",Nashik,199,2,3741.03,"Loyal Customers"
+11143197,"Siya Mani",Pune,205,4,3743.84,"Loyal Customers"
+12967305,"Bhavani Sood",Pune,526,3,3744.37,"At Risk"
+77862447,"Tejas Doshi",Pune,371,3,3745.79,"At Risk"
+76327561,"Osha Khanna",Pune,158,4,3746.68,"Loyal Customers"
+70529459,"Zayyan Parsa","Mumbai Suburban",276,3,3749.55,"At Risk"
+7076456,"Upkaar Munshi",Nanded,512,2,3755.62,Hibernating
+97825663,"Upadhriti Sha",Pune,83,5,3755.68,Champions
+87266831,"Indira Palan",Thane,479,2,3773.03,Hibernating
+19180962,"Osha Varghese","Mumbai Suburban",114,5,3783.09,Champions
+75836905,"Ganga Gill",Sangli,342,3,3784.58,"At Risk"
+43367112,"Chasmum Ramesh",Pune,327,3,3786.45,"At Risk"
+22054087,"Peter Buch",Ahmednagar,297,3,3786.97,"At Risk"
+31324823,"Utkarsh Biswas",Ahmednagar,181,2,3788.47,"Loyal Customers"
+75913572,"Aahana Menon",Raigad,95,3,3788.96,Champions
+91243571,"Ojas Deep","Mumbai Suburban",74,4,3789.62,Champions
+31576845,"Chasmum Raman",Solapur,309,3,3790.91,"At Risk"
+54952806,"Manya Kohli",Ahmednagar,132,3,3794.14,"Loyal Customers"
+12574626,"Nitesh Joshi",Nanded,67,3,3795.55,Champions
+89968482,"Elijah Bora",Kolhapur,199,4,3799.15,"Loyal Customers"
+10038382,"Rajata Balay",Thane,357,2,3803.15,Hibernating
+97492493,"Alexander Ray",Sangli,325,3,3813.46,"At Risk"
+31831843,"Aarini Bir",Pune,422,2,3816.7,Hibernating
+65514005,"Ekapad Kuruvilla",Nagpur,145,6,3817.62,"Loyal Customers"
+8395343,"Ekani Pingle",Ahmednagar,548,3,3823.56,"At Risk"
+33685414,"Nidhi Swaminathan",Jalgaon,459,2,3827.78,Hibernating
+66766629,"Harita Mander",Pune,321,3,3828.09,"At Risk"
+87059497,"Abeer Merchant",Amravati,194,2,3830.76,"Loyal Customers"
+75674671,"Balendra Bains","Mumbai Suburban",114,2,3842.85,"Loyal Customers"
+4378755,"Oscar Ratta",Pune,125,3,3850.07,Champions
+88532418,"Ansh Bahl",Thane,398,3,3850.9,"At Risk"
+40587811,"Jeevika Rajagopalan",Satara,61,3,3851.09,Champions
+73428596,"Nathaniel Sem",Pune,125,2,3855.08,"Loyal Customers"
+13465850,"Anmol Koshy",Thane,323,3,3855.75,"At Risk"
+95364457,"Nitara Bandi",Raigad,222,4,3856.54,"Loyal Customers"
+72089140,"Kritika Kalla",Raigad,76,3,3860.05,Champions
+32797235,"Shravya Chandran",Jalgaon,68,4,3862.67,Champions
+81822935,"Dhruv Ganguly",Nanded,133,5,3863.76,"Loyal Customers"
+85763665,"Eshana Narula",Aurangabad,121,3,3865.21,Champions
+48418662,"Matthew Joshi",Kolhapur,77,4,3872.41,Champions
+51661209,"Vasana Chandran",Ahmednagar,74,5,3879.21,Champions
+91550885,"Isaiah Basu",Ahmednagar,200,4,3879.91,"Loyal Customers"
+90184276,"Vasudha Brar",Thane,489,3,3882.48,"At Risk"
+99734256,"Ishwar Nair",Pune,112,3,3887.98,Champions
+77007315,"Amara Lad",Pune,123,4,3893.44,Champions
+5386246,"Oeshi Dhillon",Satara,168,3,3903.87,"Loyal Customers"
+97928781,"Dhriti Om",Thane,363,2,3905.67,Hibernating
+71956734,"Sneha Chaudhuri",Nagpur,62,2,3907.17,"Loyal Customers"
+99707100,"Falan Master","Mumbai Suburban",457,3,3910.08,"At Risk"
+98246574,"Rachita Varty",Ahmednagar,75,3,3910.16,Champions
+64932019,"Ekiya Babu",Solapur,177,2,3911.64,"Loyal Customers"
+6245778,"Reva Shanker",Amravati,362,3,3923.26,"At Risk"
+83023956,"Lopa Kalita",Nagpur,296,2,3928.44,Hibernating
+6982488,"Vanya Sachdev",Aurangabad,58,3,3935.34,Champions
+29562254,"Devansh Murty",Pune,103,4,3935.5,Champions
+22358567,"Zansi Chakraborty",Amravati,72,2,3939.54,"Loyal Customers"
+74179536,"Hitesh Ray",Sangli,166,4,3946.07,"Loyal Customers"
+53299455,"Rushil Gupta",Amravati,139,3,3948.74,"Loyal Customers"
+90649019,"Omaja Sahni",Jalgaon,175,5,3949.07,"Loyal Customers"
+38902882,"Ria Dugar",Nashik,122,3,3952.4,Champions
+3897936,"Maanav Singh",Ahmednagar,92,5,3954.55,Champions
+89699655,"Om Chadha",Jalgaon,76,3,3959.65,Champions
+75213636,"Bhanumati Chatterjee",Sangli,82,7,3961.31,Champions
+65294340,"Jasmit Kota",Satara,265,3,3968.97,"At Risk"
+87335844,"Chandran Chakraborty",Pune,258,2,3979.66,Hibernating
+10562528,"Udant Dada",Nagpur,77,7,3984.89,Champions
+54619715,"David Cherian","Mumbai Suburban",370,2,3992.36,Hibernating
+48554440,"Rohan Ganesan",Jalgaon,194,3,4002.54,"Loyal Customers"
+89476734,"Jackson Rajagopal",Sangli,518,2,4008.43,Hibernating
+36142455,"Rushil Walla",Nagpur,102,3,4013.23,Champions
+72946405,"Ria Kuruvilla",Nashik,243,3,4019.84,"At Risk"
+57967753,"Lila Tailor",Nagpur,98,3,4021.15,Champions
+88324928,"Geetika Nanda",Pune,61,5,4024.04,Champions
+68341636,"Hemani Mannan","Mumbai Suburban",64,3,4028.05,Champions
+23348269,"Rudra Dutta",Amravati,209,5,4033.43,"Loyal Customers"
+85519349,"Harshil Kari",Jalgaon,83,4,4035.97,Champions
+15808945,"Vrinda Khurana",Ahmednagar,69,4,4044.03,Champions
+92123198,"Diya Munshi",Pune,263,2,4049.49,Hibernating
+37095171,"Ira Soni",Amravati,105,3,4050.68,Champions
+95912198,"Bhavna Gara",Nagpur,102,3,4051.93,Champions
+93924203,"Xalak Goyal",Nashik,60,6,4052.14,Champions
+79960955,"Chatresh Samra",Nagpur,334,2,4069.86,Hibernating
+93938425,"Darpan Goyal",Sangli,137,4,4071.13,"Loyal Customers"
+67277562,"Arunima Borde",Ahmednagar,318,3,4075.99,"At Risk"
+21573815,"Urvashi Dalal","Mumbai Suburban",175,5,4078.75,"Loyal Customers"
+11478478,"Vedika Dugal",Nashik,85,6,4082.24,Champions
+50557979,"Kiaan Naidu",Nagpur,184,4,4091.5,"Loyal Customers"
+83660688,"Gopal Dube",Pune,496,4,4091.85,"At Risk"
+54730270,"Aradhana Munshi",Ahmednagar,120,4,4092.53,Champions
+13164195,"Fitan Uppal","Mumbai Suburban",113,4,4095.21,Champions
+73799927,"Tamanna Kashyap",Ahmednagar,63,4,4100.3,Champions
+11446157,"Nidhi Borra",Nashik,250,5,4110.35,"At Risk"
+31026200,"Saksham Garg",Pune,100,3,4112.29,Champions
+12507907,"Maanas Dugal",Raigad,516,2,4113.45,Hibernating
+57340963,"Wridesh Kothari",Nanded,174,4,4114.19,"Loyal Customers"
+31156674,"Aarav Jaggi",Thane,176,4,4118.89,"Loyal Customers"
+71252391,"Mohini Johal",Pune,164,5,4123.47,"Loyal Customers"
+61226563,"Chameli Kala",Kolhapur,276,5,4127.92,"At Risk"
+54893418,"Chatresh Prashad",Amravati,550,2,4131.26,Hibernating
+41878908,"Barkha Kanda",Amravati,416,4,4132.3,"At Risk"
+12305040,"Guneet Jayaraman",Solapur,97,3,4140.69,Champions
+43599910,"Oviya Swaminathan",Nanded,62,3,4146.11,Champions
+32830199,"Abhimanyu Suri",Kolhapur,64,4,4147.93,Champions
+29272253,"Brijesh Nadkarni","Mumbai Suburban",100,4,4149.99,Champions
+1174162,"Anirudh Vig",Nagpur,76,3,4150.22,Champions
+74172010,"Urvi Rajagopalan","Mumbai Suburban",268,3,4152.08,"At Risk"
+31813,"Indrajit Pau","Mumbai Suburban",83,2,4153.05,"Loyal Customers"
+97111069,"Megha Hora",Thane,286,4,4154.8,"At Risk"
+30285217,"Isha Sahni",Satara,450,3,4159.87,"At Risk"
+67696145,"Isaac Rattan",Thane,160,3,4163.37,"Loyal Customers"
+31456752,"Henry Borah",Nashik,264,5,4166.74,"At Risk"
+15830066,"Rishi Krishnan",Nashik,131,4,4174.99,"Loyal Customers"
+34787383,"Ekbal Talwar",Raigad,173,4,4183.19,"Loyal Customers"
+15661674,"Jyoti Ray",Jalgaon,612,2,4185.45,Hibernating
+88517890,"Anvi Swaminathan",Thane,139,2,4191,"Loyal Customers"
+61982521,"Jagat Dewan",Nagpur,256,5,4205.35,"At Risk"
+65488134,"Faqid Kar",Satara,66,5,4227.21,Champions
+61015113,"Dalaja Choudhury",Thane,256,2,4228.86,Hibernating
+59545278,"Yagnesh Randhawa",Solapur,231,3,4234.56,"At Risk"
+83412446,"Libni Kunda","Mumbai Suburban",98,3,4243.91,Champions
+59094034,"Ekanta Dass",Pune,165,4,4246.88,"Loyal Customers"
+18082040,"Jonathan Bir",Pune,217,3,4260.79,"Loyal Customers"
+49970560,"Pallavi Rao",Nagpur,110,3,4261.75,Champions
+57360162,"Aarini Rama",Solapur,169,3,4263.7,"Loyal Customers"
+37759707,"Jhalak Venkataraman",Pune,74,3,4278.08,Champions
+97664747,"Sanaya Chatterjee","Mumbai Suburban",340,3,4286.36,"At Risk"
+64151769,"Teerth Mallick",Nagpur,59,2,4286.98,"Loyal Customers"
+13189939,"Ishanvi Raman",Kolhapur,77,4,4292.58,Champions
+27336589,"Bishakha Bhargava",Thane,180,3,4294.32,"Loyal Customers"
+77961205,"Yashica Handa",Sangli,84,3,4299.02,Champions
+24357425,"Wriddhish Munshi",Nagpur,160,2,4302.15,"Loyal Customers"
+33481252,"Ishaan Naidu",Amravati,521,4,4302.53,"At Risk"
+68219091,"Tanvi Dixit",Aurangabad,278,3,4318.51,"At Risk"
+63360864,"Idika Sahni",Jalgaon,168,5,4345.1,"Loyal Customers"
+63402854,"Pallavi Sidhu",Solapur,216,1,4354.35,Promising
+30447453,"Jagrati Lad",Pune,162,4,4354.75,"Loyal Customers"
+35912599,"Neha Atwal",Nanded,86,4,4354.87,Champions
+68016312,"Qarin Bera",Nanded,208,3,4360.11,"Loyal Customers"
+80862136,"Pallavi Seth","Mumbai Suburban",164,4,4367.5,"Loyal Customers"
+96253172,"Zarna Mammen",Thane,181,4,4368.86,"Loyal Customers"
+37556526,"Anjali Varkey",Nanded,264,4,4372.59,"At Risk"
+19067680,"Rajata Mall",Pune,340,3,4374.07,"At Risk"
+57662767,"Lila Chakraborty",Nanded,96,2,4383.5,"Loyal Customers"
+77811864,"Urvashi Iyengar",Nashik,252,4,4390.11,"At Risk"
+36833857,"Omya Banik",Solapur,108,4,4398.13,Champions
+84468124,"Ishanvi Parmar",Kolhapur,79,5,4405.01,Champions
+16420489,"Divya Peri",Satara,295,5,4407.54,"At Risk"
+36737539,"Leena Naidu",Nashik,242,4,4410.29,"At Risk"
+98088303,"Neel Palan",Ahmednagar,191,5,4416.47,"Loyal Customers"
+37309023,"Dominic Dutt",Pune,74,3,4428.01,Champions
+63238941,"Vidhi Misra",Satara,131,4,4441.38,Champions
+71189232,"Darsh Bedi",Pune,245,2,4441.74,Hibernating
+45708879,"Girindra Majumdar",Pune,78,3,4452.39,Champions
+9347990,"Aarush Pingle",Raigad,75,2,4457.91,"Loyal Customers"
+51669263,"Odika Manda",Jalgaon,301,3,4459.66,"At Risk"
+44589829,"Udyati Garde",Aurangabad,171,4,4467.56,"Loyal Customers"
+83236183,"Zayan Kalla","Mumbai Suburban",126,3,4471.68,Champions
+84850688,"Atharv Nagar",Aurangabad,435,2,4475.58,Hibernating
+44269569,"Chasmum Natarajan",Pune,105,3,4513.92,Champions
+55060796,"Lopa Barman","Mumbai Suburban",271,3,4518.54,"At Risk"
+63971358,"Leela Hayre",Thane,161,3,4519.18,"Loyal Customers"
+87160527,"Gautam Ravel",Satara,97,4,4523.22,Champions
+57523973,"Darpan Rama",Nagpur,198,3,4526.06,"Loyal Customers"
+16410155,"Darika Barman",Aurangabad,132,3,4529.08,"Loyal Customers"
+66655397,"Hemal Grover",Nagpur,207,5,4539,"Loyal Customers"
+95971469,"Rachit Parikh",Solapur,128,5,4541.77,Champions
+88067569,"Aayush Sengupta",Pune,355,3,4553.81,"At Risk"
+81337068,"Ira Kapur",Thane,89,3,4554.42,Champions
+46989310,"Atharv Sharaf",Nashik,129,4,4554.72,Champions
+53636086,"Max Nadkarni",Raigad,88,4,4565.23,Champions
+48409448,"Pavani Vaidya",Pune,225,2,4568.41,"Potential Loyalists"
+60967677,"Chatura Sandhu",Ahmednagar,87,3,4577.69,Champions
+67729191,"Arin Grover",Pune,68,5,4578.67,Champions
+61320989,"Anirudh Rege",Ahmednagar,91,4,4579.27,Champions
+8651281,"Jonathan Seshadri",Pune,203,4,4598.36,"Loyal Customers"
+54923640,"Azad Nath",Satara,60,6,4611.2,Champions
+72366758,"Vedant Sengupta","Mumbai Suburban",402,4,4624.73,"At Risk"
+9738801,"Damyanti Nadkarni",Nagpur,308,4,4626.31,"At Risk"
+54139038,"Wahab Balan","Mumbai Suburban",107,3,4626.79,Champions
+2684440,"Hamsini De",Nagpur,222,5,4632.05,"Loyal Customers"
+10048910,"Pratyush Sawhney",Kolhapur,99,5,4650.11,Champions
+78254569,"Theodore Sathe",Thane,160,2,4655.55,"Loyal Customers"
+25829710,"Saumya Chhabra",Nagpur,122,4,4667.41,Champions
+49529811,"Zayyan Swaminathan",Sangli,292,4,4668.53,"At Risk"
+30188374,"Naveen Chakrabarti",Nanded,222,4,4668.72,"Loyal Customers"
+98896871,"Laksh Narula",Thane,71,2,4668.81,"Loyal Customers"
+20163931,"Gautami Doshi",Thane,115,6,4671.12,Champions
+8536503,"Ubika Om",Nashik,207,2,4673.7,"Potential Loyalists"
+820740,"Mekhala Sathe",Amravati,67,3,4674.24,Champions
+93370787,"Oni Sahota",Raigad,202,3,4683.55,"Loyal Customers"
+90346920,"Idika Acharya",Ahmednagar,112,4,4685.47,Champions
+42723554,"Pranit Wagle",Raigad,216,5,4689.29,"Loyal Customers"
+48281892,"Teerth Mukherjee",Sangli,187,4,4698.58,"Loyal Customers"
+44050697,"Hemang Ratti",Jalgaon,292,3,4703.91,"At Risk"
+21597477,"Mugdha Chaudhuri",Nagpur,209,4,4704.63,"Loyal Customers"
+65903057,"Krishna Shroff",Nanded,179,3,4705.51,"Loyal Customers"
+79773912,"Vaishnavi Gulati",Nanded,178,2,4707.07,"Loyal Customers"
+21282544,"Warda Basak",Thane,436,3,4712.64,"At Risk"
+81420960,"Warda Chanda","Mumbai Suburban",97,3,4716,Champions
+45700473,"Omkaar Padmanabhan",Nagpur,357,3,4716.87,"At Risk"
+99695529,"Charvi Tripathi",Solapur,226,3,4717.43,"Loyal Customers"
+9450435,"Sai Chaudhry",Aurangabad,231,3,4723.08,"At Risk"
+68703613,"Praneel Bir",Kolhapur,161,5,4729.46,"Loyal Customers"
+38875754,"Yash Mitter",Jalgaon,211,4,4730.35,"Loyal Customers"
+61753272,"Ojasvi Dash","Mumbai Suburban",63,6,4750.15,Champions
+45804389,"Liam Dayal",Ahmednagar,175,3,4753.06,"Loyal Customers"
+46741896,"Jagvi Patla",Pune,82,4,4767.67,Champions
+96629034,"Raghav Nayak",Kolhapur,112,2,4770.45,"Loyal Customers"
+88739922,"Harrison Yogi",Pune,247,4,4773.84,"At Risk"
+40055711,"Yug Mander",Jalgaon,203,3,4774.37,"Loyal Customers"
+9246851,"Aarush Dixit",Pune,574,2,4774.93,Hibernating
+52428250,"Thomas Rai",Thane,90,3,4807.96,Champions
+28663279,"Sai Bhatia","Mumbai Suburban",227,5,4817.49,"Loyal Customers"
+41073776,"Urmi Dara",Solapur,338,2,4819.71,Hibernating
+74735607,"Naksh Amble",Nashik,158,2,4823.61,"Loyal Customers"
+41640262,"Vihaan Gola","Mumbai Suburban",188,6,4825.71,"Loyal Customers"
+26844216,"Yochana Babu",Kolhapur,111,5,4831.98,Champions
+49881540,"Xalak Muni",Raigad,409,2,4844.49,Hibernating
+89669139,"Bishakha Natarajan","Mumbai Suburban",304,4,4856.64,"At Risk"
+75739462,"Vasana Ganesh",Thane,100,5,4860.4,Champions
+18642306,"Wazir Bahl",Nagpur,87,3,4872.8,Champions
+70363568,"Ekavir Sunder",Ahmednagar,76,4,4887.95,Champions
+46208150,"Watika Bedi",Solapur,197,4,4905.69,"Loyal Customers"
+90621147,"Vaishnavi Chowdhury",Satara,61,3,4942.45,Champions
+84161531,"Raagini Verma",Ahmednagar,392,3,4949.4,"At Risk"
+32987624,"Dalaja Arora",Satara,112,4,4953.73,Champions
+92416428,"Falak Balan",Ahmednagar,162,3,4955.43,"Loyal Customers"
+6579892,"Indrajit Sodhi",Nagpur,67,4,4960.86,Champions
+24137201,"Jyoti Grewal",Amravati,174,3,4966.75,"Loyal Customers"
+63802820,"Netra Yohannan",Ahmednagar,87,4,4979.87,Champions
+77214094,"Raksha Walla",Pune,251,3,4988.19,"At Risk"
+76850859,"Harita Bir",Nashik,69,4,5007.29,Champions
+62600289,"Tanmayi Zachariah",Sangli,97,4,5030.11,Champions
+625395,"Leena Loyal",Raigad,91,4,5032.1,Champions
+89910157,"Dayamai Ray",Aurangabad,166,5,5032.97,"Loyal Customers"
+84824280,"Kamya Narayan",Ahmednagar,155,6,5039.48,"Loyal Customers"
+85074810,"Aarna Naik",Amravati,103,5,5050.28,Champions
+42989999,"Ishwar Munshi",Ahmednagar,78,3,5055.28,Champions
+43034188,"Ekaraj Bora",Kolhapur,95,2,5063.46,"Loyal Customers"
+9278983,"Madhav Guha",Aurangabad,96,5,5067.05,Champions
+82179338,"Isha Dugar",Kolhapur,79,3,5077.62,Champions
+24144240,"Charles Parsa",Kolhapur,162,5,5081.39,"Loyal Customers"
+47955004,"Mohini Sidhu","Mumbai Suburban",339,3,5101.33,"At Risk"
+45477575,"Aarna Bawa",Nanded,100,5,5106.6,Champions
+9987182,"Tristan Hegde","Mumbai Suburban",86,4,5108.85,Champions
+30065862,"Urishilla Hegde",Sangli,98,3,5115.15,Champions
+30317733,"Janani Sawhney",Pune,69,5,5136.7,Champions
+43295656,"Wyatt Bhasin",Jalgaon,59,4,5150.8,Champions
+12622901,"Januja Kaul",Thane,295,2,5155.2,Hibernating
+6398761,"Kabir Kala",Thane,134,4,5156.79,"Loyal Customers"
+7728406,"Leela Bansal",Ahmednagar,189,5,5168.7,"Loyal Customers"
+83298567,"Vansha Kuruvilla",Nagpur,259,3,5171.52,"At Risk"
+46623192,"Warinder Sastry",Pune,189,6,5180.98,"Loyal Customers"
+85006599,"Siddharth Krishna",Sangli,230,3,5191.96,"At Risk"
+66310963,"Farhan Khare",Amravati,59,5,5198,Champions
+64535602,"Faris Mahajan",Thane,113,3,5207.3,Champions
+90298394,"Urvashi Oak",Kolhapur,79,3,5217.68,Champions
+99361865,"Ekantika Ravel",Nagpur,78,3,5226.01,Champions
+42514124,"Bakhshi Sodhi",Pune,338,3,5228.45,"At Risk"
+20834589,"Parth Madan",Kolhapur,65,3,5230.87,Champions
+80571942,"Mohammed Magar",Solapur,71,6,5232.62,Champions
+8733344,"Chandani Mishra",Nashik,127,2,5284.53,"Loyal Customers"
+60379302,"Raksha Chand","Mumbai Suburban",331,2,5290.29,Hibernating
+11616535,"Vrinda Bassi",Thane,193,4,5321.31,"Loyal Customers"
+42227189,"Nilima Borah",Amravati,302,2,5323.98,Hibernating
+24153726,"Azad Sachdev",Thane,216,3,5326.97,"Loyal Customers"
+69863493,"Yashica Madan","Mumbai Suburban",108,5,5335.61,Champions
+16561710,"Isaiah Natt",Thane,213,4,5342.15,"Loyal Customers"
+49136375,"Rohan Basak",Nanded,88,4,5348.91,Champions
+65815155,"Amara Palan",Thane,82,5,5350.66,Champions
+49152878,"Patrick Sandhu",Aurangabad,169,4,5368.82,"Loyal Customers"
+22321208,"Pratyush Bedi",Jalgaon,497,4,5382.18,"At Risk"
+47515046,"Guneet Uppal",Kolhapur,571,2,5399.91,Hibernating
+77397957,"Sachi Dubey",Aurangabad,225,3,5444.16,"Loyal Customers"
+376144,"Ira Chhabra",Thane,171,5,5456.43,"Loyal Customers"
+61763552,"Gopal Parikh",Pune,313,4,5468.43,"At Risk"
+56780331,"Vinaya Atwal",Thane,370,3,5479.4,"At Risk"
+38902193,"Yutika Sandhu",Ahmednagar,274,4,5495.04,"At Risk"
+13604883,"Siddharth Kata",Thane,139,7,5514.04,"Loyal Customers"
+16543242,"Vihaan Korpal",Jalgaon,82,5,5515.87,Champions
+52757321,"Hritik Narain","Mumbai Suburban",100,4,5518.38,Champions
+5763963,"Chandran Seth",Ahmednagar,278,5,5530.43,"At Risk"
+6061349,"Gautami Trivedi",Nanded,239,3,5571.15,"At Risk"
+77614510,"Girik Gopal",Kolhapur,96,4,5626.58,Champions
+63310076,"Chavvi Jani",Pune,159,5,5631.91,"Loyal Customers"
+9274874,"Kashvi Ganguly",Thane,129,6,5650.36,Champions
+31940833,"Urmi Amble",Kolhapur,309,6,5652.22,"At Risk"
+76212152,"Mitali Kapoor",Satara,484,3,5652.3,"At Risk"
+62323608,"Ekansh Bains",Thane,202,4,5663.8,"Loyal Customers"
+67386193,"Wakeeta Khurana",Raigad,116,5,5669.9,Champions
+22210238,"Rayaan Krishna",Pune,229,6,5683.2,"At Risk"
+93018527,"Lekha Rout",Nanded,134,7,5704.18,"Loyal Customers"
+79895967,"Hema Luthra",Nagpur,139,4,5720.69,"Loyal Customers"
+86067293,"Udarsh Gour",Sangli,113,5,5724.73,Champions
+91500615,"Varenya Vala",Nagpur,78,3,5743.24,Champions
+58111297,"Chasmum Mutti",Nagpur,113,3,5753.23,Champions
+98225598,"Neelima Som",Pune,189,5,5763.78,"Loyal Customers"
+66943324,"Gavin Karnik",Jalgaon,127,4,5767.05,Champions
+31718565,"Andrew Wable",Aurangabad,243,3,5768.22,"At Risk"
+67340606,"Onkar Arya","Mumbai Suburban",78,3,5801.29,Champions
+22694456,"Eesha Saha",Satara,83,5,5803.74,Champions
+90246977,"Yuvraj Chacko","Mumbai Suburban",161,4,5827.4,"Loyal Customers"
+84066402,"Lucky Dar",Ahmednagar,69,5,5834.46,Champions
+7228206,"Anmol Koshy",Aurangabad,208,4,5842.98,"Loyal Customers"
+34095555,"Charan Misra",Pune,338,4,5881.87,"At Risk"
+87463923,"Gagan Lal",Kolhapur,65,4,5884.35,Champions
+29973346,"Pranit Sane",Nashik,153,5,5906.52,"Loyal Customers"
+89036169,"Kashvi Chaudhuri",Sangli,345,3,5936.9,"At Risk"
+5039883,"Gavin Garg",Pune,149,5,5947.42,"Loyal Customers"
+48228547,"Anika Baria",Sangli,236,4,5960.07,"At Risk"
+67918495,"Aarav Gour",Nagpur,147,4,5985.16,"Loyal Customers"
+29689766,"Pallavi Kala",Pune,258,4,5989.31,"At Risk"
+61618079,"Isaac Sunder",Pune,94,6,5989.53,Champions
+80517784,"Udyati Dara",Jalgaon,279,6,5996.74,"At Risk"
+37691544,"Onkar Devan","Mumbai Suburban",111,4,6087.15,Champions
+85518832,"Alexander Sem",Pune,243,5,6117.95,"At Risk"
+69925688,"Yashica Sehgal",Ahmednagar,197,4,6120.52,"Loyal Customers"
+61516967,"Mohammed Morar",Nagpur,296,3,6132.35,"At Risk"
+81541985,"Panini Padmanabhan",Kolhapur,417,4,6149.75,"At Risk"
+19482392,"Yachana Nath",Nagpur,96,4,6164.05,Champions
+11202130,"Zehaan Lad",Nanded,162,4,6164.42,"Loyal Customers"
+84377964,"Saumya Babu",Pune,353,4,6173.37,"At Risk"
+38420886,"Nidra Date","Mumbai Suburban",127,6,6206.36,Champions
+18791381,"Avni Gera",Raigad,72,4,6209.4,Champions
+1603358,"Samaksh Randhawa",Raigad,484,3,6212.85,"At Risk"
+67908555,"Brinda Bahl",Thane,231,4,6223.54,"At Risk"
+48776805,"Prisha Sanghvi",Amravati,86,3,6286.35,Champions
+90448312,"Chandani Tata",Nanded,59,6,6311.52,Champions
+29562072,"Edhitha Ranganathan","Mumbai Suburban",60,4,6386.57,Champions
+62629494,"Anamika Bali",Nagpur,216,3,6400.29,"Loyal Customers"
+96989204,"Nimrat Kalita",Aurangabad,116,4,6412.81,Champions
+12059049,"Jagdish Mander",Satara,163,4,6416.26,"Loyal Customers"
+46699982,"Abhiram Sahni",Amravati,379,4,6436.32,"At Risk"
+98444183,"Radha Dâ€™Alia",Nashik,72,6,6455.67,Champions
+88866835,"Osha Dora",Thane,276,4,6474.36,"At Risk"
+10700664,"Rehaan Tara",Kolhapur,321,3,6494.97,"At Risk"
+39042103,"Maanav Gupta",Jalgaon,157,3,6498.75,"Loyal Customers"
+82359623,"Pushti Sangha","Mumbai Suburban",189,5,6525.46,"Loyal Customers"
+24308515,"Thomas Walia",Thane,164,3,6533.43,"Loyal Customers"
+28394354,"Yatin Mohanty",Nashik,229,3,6585.24,"At Risk"
+10857389,"Nihal Mital",Thane,95,4,6590.65,Champions
+35705377,"Wahab Bobal",Raigad,326,3,6606.06,"At Risk"
+97873848,"Ladli Johal",Solapur,86,3,6649.71,Champions
+51670882,"Krishna Hans",Thane,220,5,6662.05,"Loyal Customers"
+42208242,"Farhan Tata","Mumbai Suburban",66,4,6675.09,Champions
+2400009,"Jonathan Korpal",Ahmednagar,224,3,6684.24,"Loyal Customers"
+51476157,"Abdul Bali",Pune,58,4,6690.86,Champions
+27709218,"Ryan Dhingra",Kolhapur,132,4,6703.75,"Loyal Customers"
+57833505,"Pooja Nadkarni",Kolhapur,364,5,6747.53,"At Risk"
+67708491,"Dalbir Kata",Nanded,62,6,6767.33,Champions
+13251137,"Ekalinga Vasa",Sangli,129,5,6790.44,Champions
+8791577,"Warda Kohli",Pune,80,8,6844.42,Champions
+91196901,"Atharv Kurian",Nagpur,173,5,6873.18,"Loyal Customers"
+92404798,"Gautami Dayal","Mumbai Suburban",326,6,6888.06,"At Risk"
+2164524,"Kamala Natt",Pune,426,4,6930.89,"At Risk"
+14632090,"Ria Baria",Nagpur,112,3,6970.17,Champions
+12851610,"Unnati Narayanan",Nagpur,98,5,7019.26,Champions
+87266309,"Yachana Sethi",Sangli,277,3,7186.2,"At Risk"
+30823988,"Owen Sangha",Aurangabad,84,6,7225.96,Champions
+46504355,"Ridhi Oak","Mumbai Suburban",396,5,7227.63,"At Risk"
+40703374,"Wriddhish Ramachandran","Mumbai Suburban",423,4,7239.78,"At Risk"
+68965787,"Ekavir Agate",Amravati,112,5,7377.36,Champions
+64141971,"Madhavi Jaggi",Solapur,272,5,7393.65,"At Risk"
+20956158,"Kashish Misra",Ahmednagar,272,6,7396.76,"At Risk"
+21701991,"Wazir Hari",Raigad,119,7,7437.17,Champions
+12077371,"Gautami Maharaj",Nanded,424,4,7548.97,"At Risk"
+17805991,"Jhalak Rai",Raigad,105,8,7604.13,Champions
+20148223,"Manbir Dua",Thane,196,6,7858.64,"Loyal Customers"
+47625855,"Caleb Brar",Solapur,77,6,7891.08,Champions
+90021871,"Pooja Dube",Raigad,159,4,7960.33,"Loyal Customers"
+44410149,"Dhruv Patel",Ahmednagar,228,6,8067.66,"Loyal Customers"
+18465047,"Patrick Chaudhry",Nagpur,85,4,8239.17,Champions
+29584848,"Lucky Chada",Amravati,166,4,8245.77,"Loyal Customers"
+74682740,"Aarush Badami",Thane,173,4,8308.32,"Loyal Customers"
+2219590,"Upadhriti Sandhu",Jalgaon,115,4,8328.5,Champions
+67538982,"Upma Salvi",Aurangabad,176,5,8339.94,"Loyal Customers"
+26285589,"Bakhshi De",Pune,100,7,8418.36,Champions
+57291761,"Samarth Muni",Pune,67,6,8426.84,Champions
+20298398,"Urvi Bali",Nanded,145,5,8644.12,"Loyal Customers"
+12832151,"Ekavir Bhalla",Pune,99,7,8841.11,Champions
+37947202,"Eta Srinivasan",Nagpur,301,5,8869.87,"At Risk"
+13760839,"Anvi Savant",Pune,205,5,9113.99,"Loyal Customers"
+34668988,"Wishi Varughese",Thane,96,4,9160.73,Champions
+22800586,"Jacob Lad",Thane,301,4,9237.24,"At Risk"
+85561151,"Zinal Dhawan",Satara,357,4,9268.59,"At Risk"
+14472401,"Ayaan Rege","Mumbai Suburban",191,4,9275.73,"Loyal Customers"
+33331259,"Leena Deol",Nashik,204,4,9403.77,"Loyal Customers"
+4597433,"Lipika Kumer",Thane,128,6,9553.69,Champions
+12272282,"Dev Bal",Pune,86,5,9924.84,Champions
+77869660,"Nidhi Sha",Raigad,115,9,10115.75,Champions
+25128143,"Odika Kannan",Raigad,340,7,10533.39,"At Risk"
